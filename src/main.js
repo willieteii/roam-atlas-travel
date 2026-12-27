@@ -29,6 +29,11 @@ const byId = id => countries.find(c => c.id === id);
 const sumDays = c => c.cities.reduce((n, x, i) => n + x.days + (i ? x.travelDays || 0 : 0), 0);
 const maxDays = c => sumDays(c) + c.cities.reduce((n, x) => n + x.nearby.reduce((m, p) => m + p.days, 0), 0);
 const dayRange = c => sumDays(c) === maxDays(c) ? `${sumDays(c)} 天` : `${sumDays(c)}–${maxDays(c)} 天`;
+const artCache = new Map();
+function cardArt(id) {
+  if (!artCache.has(id)) artCache.set(id, 'data:image/svg+xml,' + encodeURIComponent(landscape(id)));
+  return `<img class="landscape" src="${artCache.get(id)}" alt="" loading="lazy" decoding="async">`;
+}
 const route = () => location.hash.slice(2) || 'explore';
 const journal = createJournal({escape,icon,getCountries:() => countries,refresh:renderJournal});
 function renderJournal() {
@@ -46,7 +51,7 @@ function header(active) {
 function card(c) {
   const saved = favorites.includes(c.id);
   return `<article class="country-card">
-    <div class="card-art"><a href="#/country/${c.id}" class="art-link" aria-label="探索${escape(c.name)}">${landscape(c.id)}</a>
+    <div class="card-art"><a href="#/country/${c.id}" class="art-link" aria-label="探索${escape(c.name)}">${cardArt(c.id)}</a>
     <span class="region-badge">${escape(c.region)}</span>
     <button class="save-icon ${saved ? 'saved' : ''}" data-favorite="${c.id}" aria-label="${saved ? '取消收藏' : '收藏'}${escape(c.name)}" aria-pressed="${saved}">${icon('bookmark',19)}</button></div>
     <a class="card-content" href="#/country/${c.id}"><div class="card-heading"><h3>${escape(c.name)}</h3><span class="country-code">${escape(c.id.toUpperCase())}</span></div>
@@ -94,7 +99,7 @@ function detail(c) {
       <div class="detail-banner-copy"><div class="eyebrow">DESTINATION · ${escape(c.region)}</div><h1>${escape(c.name)}</h1><p>${c.cities.map(x => escape(x.name)).join(' · ')}</p></div>
     </section>
     <div class="detail-layout"><section><div class="section-kicker">CITY GUIDE</div><h2>城市與周邊推薦</h2><p class="muted">依首次造訪的體驗與移動便利性整理。</p>
-    ${combos[c.id] ? `<div class="combo-note"><h3>${icon('map',18)} 為什麼安排在一起</h3><p>${escape(combos[c.id])}</p></div>` : ''}
+    ${(c.combination || combos[c.id]) ? `<div class="combo-note"><h3>${icon('map',18)} 為什麼安排在一起</h3><p>${escape(c.combination || combos[c.id])}</p></div>` : ''}
     <div class="city-guides">${c.cities.map((x,i) => `<article class="guide-card"><div class="guide-title"><span class="number">${String(i+1).padStart(2,'0')}</span><h3>${escape(x.name)}</h3><span class="duration">${x.days} 天</span></div>
       <p>${escape(x.reason)}</p>${i && x.travelDays ? `<p>另預留 ${x.travelDays} 天城際移動。</p>` : ''}<div class="highlights">${x.highlights.map(h => `<span>${escape(h)}</span>`).join('')}</div>
       ${x.nearby.length ? `<div class="nearby"><h4>順遊推薦</h4>${x.nearby.map(p => `<div class="nearby-item"><div><strong>${escape(p.name)}</strong><p>${escape(p.reason)}</p></div><span class="duration">+ ${p.days} 天</span></div>`).join('')}</div>` : ''}
@@ -125,7 +130,7 @@ function collection(kind) {
   const list = countries.filter(c => isPlan ? Object.hasOwn(plans,c.id) : favorites.includes(c.id));
   app.innerHTML = header(kind) + `<main class="page collection-page"><div class="section-kicker">${isPlan ? 'MY TRIPS' : 'SAVED DESTINATIONS'}</div>
     <h1>${isPlan ? '我的行程' : '收藏清單'}</h1><p class="muted">${isPlan ? '查看與調整已儲存的旅行方案。' : '你收藏的目的地都在這裡。'}</p>
-    ${list.length ? `<div class="country-grid">${list.map(c => isPlan ? `<div class="saved-plan"><a href="#/country/${c.id}">${landscape(c.id)}<h3>${escape(c.name)}</h3><p>${plans[c.id]} 天行程 · 調整行程 →</p></a><button data-delete-plan="${c.id}">移除行程</button></div>` : card(c)).join('')}</div>`
+    ${list.length ? `<div class="country-grid">${list.map(c => isPlan ? `<div class="saved-plan"><a href="#/country/${c.id}">${cardArt(c.id)}<h3>${escape(c.name)}</h3><p>${plans[c.id]} 天行程 · 調整行程 →</p></a><button data-delete-plan="${c.id}">移除行程</button></div>` : card(c)).join('')}</div>`
       : `<div class="empty-state">${icon(isPlan ? 'calendar' : 'bookmark',32)}<h2>${isPlan ? '還沒有儲存的行程' : '還沒有收藏的目的地'}</h2><p>先探索目的地，找到喜歡的旅行靈感。</p><a class="primary-button" href="#/explore">探索目的地 ${icon('arrow',17)}</a></div>`}</main>`;
 }
 function render() {

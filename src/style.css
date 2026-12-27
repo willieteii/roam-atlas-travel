@@ -52,6 +52,7 @@ h2{font-size:29px;line-height:1.3;letter-spacing:.02em;font-weight:800}
 .country-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px #36473717}
 .card-art{position:relative;height:155px;overflow:hidden;background:#b4c9b9}
 .art-link,.art-link .landscape{display:block;width:100%;height:100%}
+.art-link img,.saved-plan img{object-fit:cover}
 .region-badge{position:absolute;top:12px;left:12px;background:#fff9e8ed;color:#405547;border:1px solid #ffffff72;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700;pointer-events:none}
 .save-icon{position:absolute;right:11px;top:11px;width:33px;height:33px;border-radius:50%;border:1px solid #ffffffa0;background:#fffaf0e8;color:#47604e;display:grid;place-items:center}
 .save-icon.saved{background:var(--green);color:#fff9e9;border-color:var(--green)}

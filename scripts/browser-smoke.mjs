@@ -33,6 +33,7 @@ try {
   const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}));});
   const evaluate=async expression=>(await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true})).result.value;
   await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+  await send('Page.navigate',{url:'http://localhost:5179/'});
   for(let i=0;i<50;i++){if(await evaluate("document.querySelectorAll('.country-card').length") === expectedCount)break;await sleep(200);}
   const count=await evaluate("document.querySelectorAll('.country-card').length");
   if(count!==expectedCount) {

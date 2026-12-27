@@ -1,11 +1,18 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 const input = new URL('../data/research.json', import.meta.url);
 const output = new URL('../data/destinations.json', import.meta.url);
-const countries = JSON.parse(await readFile(input, 'utf8'));
-const countryIds = new Set();
 const assert = (condition, message) => { if (!condition) throw new Error(message); };
+const countries = JSON.parse(await readFile(input, 'utf8'));
+const dataDirectory = new URL('../data/', import.meta.url);
+const additions = (await readdir(dataDirectory)).filter(name => /^add-.*\.json$/.test(name)).sort();
+for (const name of additions) {
+  const extra = JSON.parse(await readFile(new URL(name, dataDirectory), 'utf8'));
+  assert(Array.isArray(extra), 'Expected country array in ' + name);
+  countries.push(...extra);
+}
+const countryIds = new Set();
 const string = (value, field) => {
   assert(typeof value === 'string' && value.trim(), `Invalid ${field}`);
   return value.trim();

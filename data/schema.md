@@ -1,6 +1,6 @@
 # 旅遊目的地資料
 
-`research.json` 保存蒐集原稿，執行 `node scripts/organize.mjs` 後產生 `destinations.json`，供網站與行程邏輯使用。
+`research.json` 與 `add-*.json` 保存蒐集原稿，執行 `node scripts/organize.mjs` 後產生 `destinations.json`，供網站與行程邏輯使用。國家層級可用 `combination` 說明城市搭配理由。
 
 每筆國家資料包含 `id`（唯一英文字母代碼）、`name`（繁體中文國名）、`region`（區域）、`cities`（城市陣列）。
 

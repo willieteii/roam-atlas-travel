@@ -32,8 +32,12 @@ function monument(id, roof) {
   return null;
 }
 const rng = seed => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+function generatedPalette(id) {
+  const hue = [...id].reduce((n,c) => (n * 31 + c.charCodeAt(0)) % 360, 17);
+  return [`hsl(${hue} 29% 75%)`, '#f2dcb8', `hsl(${hue} 15% 61%)`, `hsl(${hue} 22% 43%)`, `hsl(${hue} 30% 36%)`, '#b98762'];
+}
 export function landscape(id = 'austria', wide = false) {
-  const [sky, light, far, mid, water, roof] = palettes[id] || palettes.austria;
+  const [sky, light, far, mid, water, roof] = palettes[id] || generatedPalette(id);
   const rand = rng(92 + id.length * 41);
   const ridge = 'M0 148 35 126 54 130 84 96 102 102 121 82 147 106 168 110 192 132 217 115 242 91 257 99 278 75 292 83 318 120 336 108 362 121 390 94 402 99 426 72 443 86 463 84 486 112 504 115 526 136 549 114 566 118 592 92 610 95 634 69 655 82 677 80 699 108 722 102 739 76 751 81 782 34 796 43 808 41 827 69 845 75 867 107 884 88 897 86 916 61 928 70 942 67 960 91 976 94 1000 125 1000 179 0 179Z';
   const peaks = [

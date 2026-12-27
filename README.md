@@ -27,7 +27,7 @@ https://willieteii.github.io/roam-atlas-travel/ 。
 
 ## 功能
 
-- 探索 16 國、42 座首次旅遊推薦城市，依洲別篩選並搜尋國家、城市及景點。
+- 探索 50 個國家與地區、130 個城市及旅遊基地，依區域篩選並搜尋國家、城市及景點。
 - 查看城市特色、搭配理由、周邊推薦、建議天數及旅遊資訊來源。
 - 選擇精華遊、城市遊、完整遊，或自行調整天數。天數不足時顯示未納入的景點及原因。
 - 收藏目的地與儲存行程，資料保存在目前瀏覽器的 localStorage。
@@ -37,7 +37,7 @@ https://willieteii.github.io/roam-atlas-travel/ 。
 
 ## 資料與程式
 
-- `data/research.json` 為旅遊資料原稿，`data/schema.md` 說明欄位。
+- `data/research.json` 與 `data/add-*.json` 為旅遊資料原稿，`data/schema.md` 說明欄位。
 - 修改原稿後執行 `node scripts/organize.mjs`，驗證並產生網站使用的 `data/destinations.json`。
 - `src/combos.js` 保存城市組合推薦理由。
 - `src/itinerary.js` 依城市停留天數與周邊優先順序產生每日安排。

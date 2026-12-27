@@ -1,0 +1,640 @@
+[
+  {
+    "id": "taiwan",
+    "name": "台灣",
+    "region": "亞洲",
+    "combination": "台北可體驗博物館與夜市，台南和高雄適合歷史街區與港灣。沿西部鐵路南下，近郊可依興趣增減。",
+    "cities": [
+      {
+        "id": "taipei",
+        "name": "台北",
+        "days": 3,
+        "reason": "都會文化、故宮與夜市集中，適合初訪。",
+        "highlights": [
+          "台北101",
+          "國立故宮博物院",
+          "士林夜市"
+        ],
+        "nearby": [
+          {
+            "name": "九份與金瓜石",
+            "days": 1,
+            "reason": "山城街道與礦業歷史，適合從台北延伸。"
+          },
+          {
+            "name": "北投",
+            "days": 1,
+            "reason": "溫泉與山麓散步，可安排半日到一日。"
+          }
+        ],
+        "sources": [
+          "https://eng.taiwan.net.tw/m1.aspx?sNo=0002090"
+        ]
+      },
+      {
+        "id": "tainan",
+        "name": "台南",
+        "days": 2,
+        "reason": "古蹟與小吃密集，適合步行探索歷史。",
+        "highlights": [
+          "赤崁樓",
+          "安平古堡",
+          "神農街"
+        ],
+        "nearby": [
+          {
+            "name": "四草",
+            "days": 1,
+            "reason": "水道與濕地生態可搭配安平。"
+          }
+        ],
+        "sources": [
+          "https://eng.taiwan.net.tw/m1.aspx?sNo=0002119"
+        ]
+      },
+      {
+        "id": "kaohsiung",
+        "name": "高雄",
+        "days": 2,
+        "reason": "港都藝術與海岸景色，適合作南部旅行終點。",
+        "highlights": [
+          "駁二藝術特區",
+          "西子灣",
+          "蓮池潭"
+        ],
+        "nearby": [
+          {
+            "name": "旗津",
+            "days": 1,
+            "reason": "渡輪連接港區，適合安排海岸散步。"
+          }
+        ],
+        "sources": [
+          "https://eng.taiwan.net.tw/m1.aspx?sNo=0029003"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "china",
+    "name": "中國",
+    "region": "亞洲",
+    "combination": "北京的宮城與長城、西安的古都遺跡、上海的近代城市風貌各有特色。三城距離較遠，需為鐵路或航班預留時間。",
+    "cities": [
+      {
+        "id": "beijing",
+        "name": "北京",
+        "days": 3,
+        "reason": "宮城與歷史建築呈現首都文化。",
+        "highlights": [
+          "故宮",
+          "天壇",
+          "頤和園"
+        ],
+        "nearby": [
+          {
+            "name": "八達嶺長城",
+            "days": 1,
+            "reason": "山勢與長城景觀可作一日延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.travelchina.org.cn/en"
+        ]
+      },
+      {
+        "id": "xian",
+        "name": "西安",
+        "days": 3,
+        "reason": "古城牆與秦代歷史適合文化旅行。",
+        "highlights": [
+          "兵馬俑",
+          "西安城牆",
+          "大雁塔"
+        ],
+        "nearby": [
+          {
+            "name": "華清宮",
+            "days": 1,
+            "reason": "可與臨潼歷史景點搭配。"
+          }
+        ],
+        "sources": [
+          "https://en.xa.gov.cn/MediaCenter/News/1724352877814165506.html",
+          "https://www.travelchina.org.cn/en"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "shanghai",
+        "name": "上海",
+        "days": 3,
+        "reason": "外灘建築與現代街區展現不同時代。",
+        "highlights": [
+          "外灘",
+          "豫園",
+          "上海博物館"
+        ],
+        "nearby": [
+          {
+            "name": "蘇州",
+            "days": 1,
+            "reason": "江南園林與古城可從上海延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.travelchina.org.cn/en"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "hong-kong",
+    "name": "香港",
+    "region": "亞洲",
+    "combination": "香港島、九龍及大嶼山是同一城市的不同區域，可依序安排港景、街區與自然風景。",
+    "cities": [
+      {
+        "id": "hong-kong-island",
+        "name": "香港島",
+        "days": 2,
+        "reason": "電車、舊城街區與山頂視野兼具。",
+        "highlights": [
+          "太平山頂",
+          "中環",
+          "天星小輪香港端"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.discoverhongkong.com/eng/attractions.html"
+        ]
+      },
+      {
+        "id": "kowloon",
+        "name": "九龍",
+        "days": 2,
+        "reason": "海濱夜景與旺角街市展現城市生活。",
+        "highlights": [
+          "尖沙咀海濱",
+          "星光大道",
+          "旺角"
+        ],
+        "nearby": [
+          {
+            "name": "西九文化區",
+            "days": 1,
+            "reason": "藝術展館與海濱步道可延伸九龍行程。"
+          }
+        ],
+        "sources": [
+          "https://www.discoverhongkong.com/eng/attractions.html"
+        ]
+      },
+      {
+        "id": "lantau",
+        "name": "大嶼山",
+        "days": 1,
+        "reason": "天壇大佛與離島風光適合單日安排。",
+        "highlights": [
+          "昂坪360",
+          "天壇大佛",
+          "大澳"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-lantau-island.html"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "macau",
+    "name": "澳門",
+    "region": "亞洲",
+    "combination": "澳門半島的歷史建築、氹仔的街巷與路環的漁村風貌可用短程交通串聯。時間少可先選半島與氹仔。",
+    "cities": [
+      {
+        "id": "macau-peninsula",
+        "name": "澳門半島",
+        "days": 2,
+        "reason": "中葡歷史街景與廟宇適合首次步行探索。",
+        "highlights": [
+          "大三巴牌坊",
+          "議事亭前地",
+          "媽閣廟"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.macaotourism.gov.mo/en/macao-full-of-fun/world-heritage-tour-in-central-district"
+        ]
+      },
+      {
+        "id": "taipa",
+        "name": "氹仔",
+        "days": 1,
+        "reason": "舊城區與葡式建築呈現另一種街區風貌。",
+        "highlights": [
+          "官也街",
+          "氹仔舊城區",
+          "龍環葡韻"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.macaotourism.gov.mo/en/step-out-macao/taipa"
+        ]
+      },
+      {
+        "id": "coloane",
+        "name": "路環",
+        "days": 1,
+        "reason": "漁村小巷與海岸適合放慢步調。",
+        "highlights": [
+          "路環村",
+          "聖方濟各聖堂",
+          "路環碼頭"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.macaotourism.gov.mo/en/step-out-macao/coloane"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "singapore",
+    "name": "新加坡",
+    "region": "亞洲",
+    "combination": "濱海灣的現代地標、牛車水的文化街區與聖淘沙的休閒設施可在同一城市串聯，依興趣分配天數。",
+    "cities": [
+      {
+        "id": "marina-bay",
+        "name": "濱海灣",
+        "days": 2,
+        "reason": "花園與天際線呈現城市代表景觀。",
+        "highlights": [
+          "濱海灣花園",
+          "魚尾獅公園",
+          "藝術科學博物館"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/marina-bay/"
+        ]
+      },
+      {
+        "id": "chinatown",
+        "name": "牛車水",
+        "days": 1,
+        "reason": "寺廟、熟食中心與街屋適合文化散步。",
+        "highlights": [
+          "佛牙寺",
+          "牛車水街區",
+          "麥士威熟食中心"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitsingapore.com/"
+        ]
+      },
+      {
+        "id": "sentosa",
+        "name": "聖淘沙",
+        "days": 1,
+        "reason": "海灘與主題娛樂適合家庭或休閒旅行。",
+        "highlights": [
+          "聖淘沙海灘",
+          "新加坡環球影城"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitsingapore.com/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "malaysia",
+    "name": "馬來西亞",
+    "region": "亞洲",
+    "combination": "吉隆坡的現代地標可搭配馬六甲歷史街區與檳城美食。半島南北移動需預留交通時間。",
+    "cities": [
+      {
+        "id": "kuala-lumpur",
+        "name": "吉隆坡",
+        "days": 3,
+        "reason": "雙子星塔與多元族群街區適合初訪。",
+        "highlights": [
+          "雙子星塔",
+          "獨立廣場",
+          "茨廠街"
+        ],
+        "nearby": [
+          {
+            "name": "黑風洞",
+            "days": 1,
+            "reason": "石灰岩洞穴與印度教寺廟可由市區延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"
+        ]
+      },
+      {
+        "id": "melaka",
+        "name": "馬六甲",
+        "days": 2,
+        "reason": "歷史街區保留多元商貿文化。",
+        "highlights": [
+          "荷蘭紅屋",
+          "雞場街",
+          "馬六甲河"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/melaka/"
+        ]
+      },
+      {
+        "id": "george-town",
+        "name": "喬治市",
+        "days": 3,
+        "reason": "檳城街屋、壁畫與小吃適合慢遊。",
+        "highlights": [
+          "喬治市古城",
+          "姓氏橋",
+          "升旗山"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/penang/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "vietnam",
+    "name": "越南",
+    "region": "亞洲",
+    "combination": "河內的老城、中部會安古街與胡志明市的城市生活各有特色。南北跨度大，短行程宜擇一區域。",
+    "cities": [
+      {
+        "id": "hanoi",
+        "name": "河內",
+        "days": 3,
+        "reason": "老城、湖泊與飲食適合初次認識北越。",
+        "highlights": [
+          "還劍湖",
+          "河內古街",
+          "文廟"
+        ],
+        "nearby": [
+          {
+            "name": "寧平",
+            "days": 1,
+            "reason": "長安水路與古都可安排一日往返。"
+          },
+          {
+            "name": "下龍灣",
+            "days": 2,
+            "reason": "喀斯特海灣適合預留過夜時間。"
+          }
+        ],
+        "sources": [
+          "https://vietnam.travel/place-to-go/red-river-delta/ha-noi/"
+        ]
+      },
+      {
+        "id": "hoi-an",
+        "name": "會安與峴港",
+        "days": 3,
+        "reason": "會安古街與峴港海岸可合併探索中越。",
+        "highlights": [
+          "會安古城",
+          "五行山",
+          "美溪沙灘"
+        ],
+        "nearby": [
+          {
+            "name": "順化",
+            "days": 2,
+            "reason": "古都宮城較遠，適合延長行程。"
+          }
+        ],
+        "sources": [
+          "https://vietnam.travel/things-to-do/vietnam-360-degrees/"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "ho-chi-minh",
+        "name": "胡志明市",
+        "days": 3,
+        "reason": "歷史建築、咖啡館與市場展現南越城市生活。",
+        "highlights": [
+          "濱城市場",
+          "統一宮",
+          "中央郵局"
+        ],
+        "nearby": [
+          {
+            "name": "湄公河三角洲",
+            "days": 1,
+            "reason": "水鄉與河岸生活可作一日延伸。"
+          }
+        ],
+        "sources": [
+          "https://vietnam.travel/place-to-go/southeastern-vietnam/ho-chi-minh-city/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "indonesia",
+    "name": "印尼",
+    "region": "亞洲",
+    "combination": "峇里島可結合烏布的藝術稻田與南部海岸；日惹的寺廟文化位於另一座島，需另留跨島交通時間。",
+    "cities": [
+      {
+        "id": "ubud",
+        "name": "烏布",
+        "days": 3,
+        "reason": "藝術聚落、寺廟與稻田適合文化慢遊。",
+        "highlights": [
+          "烏布皇宮",
+          "聖猴森林",
+          "莎拉絲瓦蒂水神廟"
+        ],
+        "nearby": [
+          {
+            "name": "德哥拉朗",
+            "days": 1,
+            "reason": "梯田景色可搭配烏布周邊散步。"
+          }
+        ],
+        "sources": [
+          "https://www.indonesia.travel/id/en/destination/bali-nusa-tenggara/bali/ubud"
+        ]
+      },
+      {
+        "id": "bali-coast",
+        "name": "峇里島南部",
+        "days": 2,
+        "reason": "海灘與海崖寺廟適合放鬆行程。",
+        "highlights": [
+          "烏魯瓦圖海神廟",
+          "金巴蘭海灘",
+          "水明漾"
+        ],
+        "nearby": [
+          {
+            "name": "努沙佩尼達",
+            "days": 1,
+            "reason": "離島需搭船，留意海況並預留一日。"
+          }
+        ],
+        "sources": [
+          "https://www.indonesia.travel/id/en/destination/bali-nusa-tenggara/bali/bali"
+        ]
+      },
+      {
+        "id": "yogyakarta",
+        "name": "日惹",
+        "days": 3,
+        "reason": "婆羅浮屠與普蘭巴南適合歷史文化旅行。",
+        "highlights": [
+          "日惹皇宮",
+          "婆羅浮屠",
+          "普蘭巴南"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.indonesia.travel/us/en/destination/java/yogyakarta/yogyakarta"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "philippines",
+    "name": "菲律賓",
+    "region": "亞洲",
+    "combination": "馬尼拉的歷史街區與宿霧的文化、海島活動可分段安排；巴拉望需另留交通與天候彈性。",
+    "cities": [
+      {
+        "id": "manila",
+        "name": "馬尼拉",
+        "days": 2,
+        "reason": "古城與博物館適合認識菲律賓歷史。",
+        "highlights": [
+          "王城區",
+          "聖奧古斯丁教堂",
+          "黎剎公園"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://philippines.travel/"
+        ]
+      },
+      {
+        "id": "cebu",
+        "name": "宿霧",
+        "days": 3,
+        "reason": "歷史古蹟與離島活動兼具。",
+        "highlights": [
+          "麥哲倫十字架",
+          "聖嬰聖殿",
+          "聖佩德羅堡"
+        ],
+        "nearby": [
+          {
+            "name": "麥克坦島",
+            "days": 1,
+            "reason": "海島休閒適合從宿霧延伸。"
+          }
+        ],
+        "sources": [
+          "https://philippines.travel/destinations/cebu-city/index"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "palawan",
+        "name": "巴拉望",
+        "days": 4,
+        "reason": "石灰岩海灣與潛水景觀需較充裕時間。",
+        "highlights": [
+          "愛妮島跳島",
+          "科隆灣"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://philippines.travel/destinations/palawan/index"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "india",
+    "name": "印度",
+    "region": "亞洲",
+    "combination": "德里、阿格拉與齋浦爾構成常見金三角路線，適合串聯宮殿與歷史建築。各城間需預留陸路交通。",
+    "cities": [
+      {
+        "id": "delhi",
+        "name": "德里",
+        "days": 3,
+        "reason": "古城、市集與歷史建築呈現多層文化。",
+        "highlights": [
+          "紅堡",
+          "蓮花寺",
+          "胡馬雍陵"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.incredibleindia.gov.in/en/rajasthan/jaipur.html"
+        ]
+      },
+      {
+        "id": "agra",
+        "name": "阿格拉",
+        "days": 2,
+        "reason": "泰姬瑪哈陵與阿格拉堡是代表性歷史建築。",
+        "highlights": [
+          "泰姬瑪哈陵",
+          "阿格拉堡",
+          "月光花園"
+        ],
+        "nearby": [
+          {
+            "name": "法塔赫布爾西格里",
+            "days": 1,
+            "reason": "古城遺址適合從阿格拉延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.incredibleindia.gov.in/en/rajasthan/jaipur.html"
+        ]
+      },
+      {
+        "id": "jaipur",
+        "name": "齋浦爾",
+        "days": 3,
+        "reason": "粉紅城的宮殿與堡壘適合文化探索。",
+        "highlights": [
+          "風之宮殿",
+          "琥珀堡",
+          "城市宮殿"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.incredibleindia.gov.in/en/rajasthan/jaipur.html"
+        ],
+        "travelDays": 1
+      }
+    ]
+  }
+]

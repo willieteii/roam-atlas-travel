@@ -1,0 +1,744 @@
+[
+  {
+    "id": "hungary",
+    "name": "匈牙利",
+    "region": "歐洲",
+    "combination": "布達佩斯的河岸與溫泉適合城市漫遊，接著到埃格爾體驗巴洛克老城與葡萄酒文化。佩奇較遠，建議另留交通時間。",
+    "cities": [
+      {
+        "id": "budapest",
+        "name": "布達佩斯",
+        "days": 3,
+        "reason": "多瑙河兩岸的歷史建築、溫泉與夜景適合初訪。",
+        "highlights": [
+          "國會大廈",
+          "漁人堡",
+          "塞切尼溫泉",
+          "多瑙河遊船"
+        ],
+        "nearby": [
+          {
+            "name": "聖安德烈",
+            "days": 1,
+            "reason": "河畔小鎮與藝廊適合由布達佩斯延伸。"
+          }
+        ],
+        "sources": [
+          "https://visithungary.com/en/magazine/budapest-step-by-step-two-themed-walks-for-discovering-the-city.html"
+        ]
+      },
+      {
+        "id": "eger",
+        "name": "埃格爾",
+        "days": 2,
+        "reason": "巴洛克老城、城堡與酒窖展現匈牙利北部特色。",
+        "highlights": [
+          "埃格爾城堡",
+          "主教宮",
+          "美女谷"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://visithungary.com/en/places-to-go/world-heritage-sites/world-heritage-sites-in-budapest.html"
+        ]
+      },
+      {
+        "id": "pecs",
+        "name": "佩奇",
+        "days": 2,
+        "reason": "早期基督教遺址與陶瓷藝術帶來不同於首都的體驗。",
+        "highlights": [
+          "早期基督教墓地",
+          "紹爾奈文化區",
+          "塞切尼廣場"
+        ],
+        "nearby": [
+          {
+            "name": "維拉尼",
+            "days": 1,
+            "reason": "葡萄酒產區適合從佩奇延伸。"
+          }
+        ],
+        "sources": [
+          "https://visithungary.com/en/magazine/10-must-see-spots-what-to-see-in-pecs-and-around-villany.html"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "netherlands",
+    "name": "荷蘭",
+    "region": "歐洲",
+    "combination": "阿姆斯特丹運河與博物館可搭配鹿特丹的現代建築。兩城適合鐵路串聯，鬱金香季節與周邊花園開放時間需另確認。",
+    "cities": [
+      {
+        "id": "amsterdam",
+        "name": "阿姆斯特丹",
+        "days": 3,
+        "reason": "運河街景與荷蘭藝術博物館是初訪重點。",
+        "highlights": [
+          "運河區",
+          "國家博物館",
+          "梵谷博物館",
+          "安妮之家"
+        ],
+        "nearby": [
+          {
+            "name": "桑斯安斯風車村",
+            "days": 1,
+            "reason": "傳統風車與木屋適合一日延伸。"
+          },
+          {
+            "name": "庫肯霍夫花園",
+            "days": 1,
+            "reason": "春季花卉行程，須確認開放季。"
+          }
+        ],
+        "sources": [
+          "https://www.holland.com/global/tourism/visit-the-netherlands/visit-the-cities/amsterdam"
+        ]
+      },
+      {
+        "id": "rotterdam",
+        "name": "鹿特丹",
+        "days": 2,
+        "reason": "現代建築與港口文化展現荷蘭不同面貌。",
+        "highlights": [
+          "方塊屋",
+          "市場大廳",
+          "伊拉斯謨橋"
+        ],
+        "nearby": [
+          {
+            "name": "台夫特",
+            "days": 1,
+            "reason": "運河老城與陶瓷文化可由鹿特丹順遊。"
+          }
+        ],
+        "sources": [
+          "https://www.holland.com/global/tourism/visit-the-netherlands/visit-the-cities/best-city-breaks-beyond-amsterdam"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "belgium",
+    "name": "比利時",
+    "region": "歐洲",
+    "combination": "布魯塞爾可作為入境與博物館基地，布魯日和根特以中世紀街道及運河見長。三城距離較近，可搭火車串聯。",
+    "cities": [
+      {
+        "id": "brussels",
+        "name": "布魯塞爾",
+        "days": 2,
+        "reason": "大廣場、漫畫文化與美術館適合初次認識比利時。",
+        "highlights": [
+          "大廣場",
+          "漫畫牆",
+          "馬格利特博物館",
+          "原子球塔"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visit.brussels/en/visitors/what-to-do/must-see-attractions"
+        ]
+      },
+      {
+        "id": "bruges",
+        "name": "布魯日",
+        "days": 2,
+        "reason": "完整的中世紀街景與運河適合步行慢遊。",
+        "highlights": [
+          "市集廣場",
+          "鐘樓",
+          "玫瑰碼頭",
+          "格羅寧格博物館"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitflanders.com/en/flemish-destinations/bruges"
+        ]
+      },
+      {
+        "id": "ghent",
+        "name": "根特",
+        "days": 1,
+        "reason": "城堡與河岸古城可作為布魯日和布魯塞爾之間的停留。",
+        "highlights": [
+          "伯爵城堡",
+          "聖巴夫主教座堂",
+          "格拉斯雷河岸"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitflanders.com/en/flemish-destinations/ghent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "czechia",
+    "name": "捷克",
+    "region": "歐洲",
+    "combination": "布拉格的城堡與老城是初訪核心，南波希米亞的庫倫洛夫可延伸古鎮體驗。布爾諾較靠東南，適合行程較長時加入。",
+    "cities": [
+      {
+        "id": "prague",
+        "name": "布拉格",
+        "days": 3,
+        "reason": "城堡、查理大橋與老城廣場集中，適合步行探索。",
+        "highlights": [
+          "布拉格城堡",
+          "查理大橋",
+          "老城廣場",
+          "天文鐘"
+        ],
+        "nearby": [
+          {
+            "name": "庫特納霍拉",
+            "days": 1,
+            "reason": "銀礦歷史與聖芭芭拉教堂適合一日遊。"
+          }
+        ],
+        "sources": [
+          "https://www.visitczechia.com/en-us/destinations/prague"
+        ]
+      },
+      {
+        "id": "cesky-krumlov",
+        "name": "庫倫洛夫",
+        "days": 2,
+        "reason": "伏爾塔瓦河環繞的古城與城堡適合留宿。",
+        "highlights": [
+          "庫倫洛夫城堡",
+          "歷史城區",
+          "城堡塔"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-cesky-krumlov-unesco"
+        ]
+      },
+      {
+        "id": "brno",
+        "name": "布爾諾",
+        "days": 2,
+        "reason": "摩拉維亞文化、城堡與咖啡館適合延伸探索。",
+        "highlights": [
+          "施皮爾伯克城堡",
+          "聖彼得與保羅主教座堂",
+          "地下迷宮"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-brno"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "poland",
+    "name": "波蘭",
+    "region": "歐洲",
+    "combination": "華沙的戰後重建老城與克拉科夫的皇家遺產相互補充。格但斯克在北部，加入時須留出鐵路移動時間。",
+    "cities": [
+      {
+        "id": "warsaw",
+        "name": "華沙",
+        "days": 2,
+        "reason": "皇家路線與歷史博物館呈現首都的重建與文化。",
+        "highlights": [
+          "華沙老城",
+          "皇家城堡",
+          "華沙起義博物館"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.poland.travel/en/warsaw/"
+        ]
+      },
+      {
+        "id": "krakow",
+        "name": "克拉科夫",
+        "days": 3,
+        "reason": "皇家城堡與市集廣場適合深入體驗歷史城區。",
+        "highlights": [
+          "瓦維爾城堡",
+          "主市集廣場",
+          "卡齊米日區"
+        ],
+        "nearby": [
+          {
+            "name": "維利奇卡鹽礦",
+            "days": 1,
+            "reason": "地下鹽礦可從克拉科夫安排延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.poland.travel/en/krakow-city-break/"
+        ]
+      },
+      {
+        "id": "gdansk",
+        "name": "格但斯克",
+        "days": 2,
+        "reason": "波羅的海港口的商人建築與海事歷史特色鮮明。",
+        "highlights": [
+          "長街",
+          "海神噴泉",
+          "歐洲團結中心"
+        ],
+        "nearby": [
+          {
+            "name": "索波特",
+            "days": 1,
+            "reason": "海濱步道適合搭配格但斯克。"
+          }
+        ],
+        "sources": [
+          "https://www.poland.travel/en/gdansk-city-break/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "denmark",
+    "name": "丹麥",
+    "region": "歐洲",
+    "combination": "哥本哈根的設計與王宮可搭配安徒生故鄉歐登塞及奧胡斯的博物館。鐵路可串聯三城，短天數先留在首都與近郊。",
+    "cities": [
+      {
+        "id": "copenhagen",
+        "name": "哥本哈根",
+        "days": 3,
+        "reason": "新港、王宮與設計街區適合首次認識丹麥。",
+        "highlights": [
+          "新港",
+          "阿美琳堡",
+          "趣伏里公園",
+          "圓塔"
+        ],
+        "nearby": [
+          {
+            "name": "羅斯基勒",
+            "days": 1,
+            "reason": "維京船博物館與主教座堂適合一日遊。"
+          },
+          {
+            "name": "克倫堡城堡",
+            "days": 1,
+            "reason": "北西蘭海岸城堡可由首都延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.visitdenmark.com/denmark/destinations/copenhagen/must-sees"
+        ]
+      },
+      {
+        "id": "odense",
+        "name": "歐登塞",
+        "days": 2,
+        "reason": "安徒生博物館與老街展現丹麥童話文化。",
+        "highlights": [
+          "安徒生之家",
+          "老城街道",
+          "河畔公園"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitdenmark.com/denmark/destinations/fyn/odense"
+        ]
+      },
+      {
+        "id": "aarhus",
+        "name": "奧胡斯",
+        "days": 2,
+        "reason": "藝術館、露天博物館與海港帶來現代城市體驗。",
+        "highlights": [
+          "ARoS 藝術博物館",
+          "老城博物館",
+          "海港區"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitdenmark.com/denmark/destinations/jutland/aarhus"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "norway",
+    "name": "挪威",
+    "region": "歐洲",
+    "combination": "奧斯陸的博物館與卑爾根的峽灣門戶可搭配鐵路旅行。特羅姆瑟在北部，需預留飛行及天候調整時間。",
+    "cities": [
+      {
+        "id": "oslo",
+        "name": "奧斯陸",
+        "days": 2,
+        "reason": "海港建築、藝術與博物館適合城市初訪。",
+        "highlights": [
+          "歌劇院",
+          "孟克美術館",
+          "阿克爾碼頭"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitnorway.com/places-to-go/eastern-norway/oslo/plan-your-trip/?lang=usa"
+        ]
+      },
+      {
+        "id": "bergen",
+        "name": "卑爾根",
+        "days": 2,
+        "reason": "彩色木屋港區與峽灣是西岸旅行重點。",
+        "highlights": [
+          "布呂根",
+          "弗洛伊恩山",
+          "魚市場"
+        ],
+        "nearby": [
+          {
+            "name": "松恩峽灣",
+            "days": 2,
+            "reason": "從卑爾根延伸搭船與鐵路，須預留轉乘。"
+          }
+        ],
+        "sources": [
+          "https://www.visitnorway.com/places-to-go/top-10-places-in-norway/"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "tromso",
+        "name": "特羅姆瑟",
+        "days": 3,
+        "reason": "北極圈城市適合依季節規劃極光或午夜太陽體驗。",
+        "highlights": [
+          "北極教堂",
+          "纜車展望台",
+          "極地博物館"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitnorway.com/places-to-go/top-10-places-in-norway/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "name": "瑞典",
+    "region": "歐洲",
+    "combination": "斯德哥爾摩的群島與歷史城區、哥德堡的海港以及馬爾默的設計建築可分段體驗。兩端距離較長，建議保留鐵路移動時間。",
+    "cities": [
+      {
+        "id": "stockholm",
+        "name": "斯德哥爾摩",
+        "days": 3,
+        "reason": "老城、群島與博物館展現瑞典首都特色。",
+        "highlights": [
+          "舊城區",
+          "瓦薩博物館",
+          "皇宮"
+        ],
+        "nearby": [
+          {
+            "name": "群島遊船",
+            "days": 1,
+            "reason": "離島航線與景觀適合額外留一天，須確認季節班次。"
+          }
+        ],
+        "sources": [
+          "https://visitsweden.com/where-to-go/city-break-in-sweden/"
+        ]
+      },
+      {
+        "id": "gothenburg",
+        "name": "哥德堡",
+        "days": 2,
+        "reason": "西岸海港、美食與博物館適合城市慢遊。",
+        "highlights": [
+          "哈加街區",
+          "哥德堡美術館",
+          "群島海岸"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://visitsweden.com/where-to-go/city-break-in-sweden/"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "malmo",
+        "name": "馬爾默",
+        "days": 2,
+        "reason": "老城與轉體大樓展現歷史和現代建築對比。",
+        "highlights": [
+          "小廣場",
+          "馬爾默城堡",
+          "轉體大樓"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://visitsweden.com/where-to-go/city-break-in-sweden/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "finland",
+    "name": "芬蘭",
+    "region": "歐洲",
+    "combination": "赫爾辛基可搭配湖畔坦佩雷，感受設計與桑拿文化。羅瓦涅米位於拉普蘭，加入時需另留長途交通與季節活動時間。",
+    "cities": [
+      {
+        "id": "helsinki",
+        "name": "赫爾辛基",
+        "days": 3,
+        "reason": "設計街區、市集與海上要塞適合初次造訪。",
+        "highlights": [
+          "赫爾辛基主教座堂",
+          "市場廣場",
+          "芬蘭堡"
+        ],
+        "nearby": [
+          {
+            "name": "波爾沃",
+            "days": 1,
+            "reason": "彩色木屋與老城街道可從首都延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.visitfinland.com/en/places-to-go/"
+        ]
+      },
+      {
+        "id": "tampere",
+        "name": "坦佩雷",
+        "days": 2,
+        "reason": "雙湖景觀、公共桑拿與工業遺產呈現芬蘭日常。",
+        "highlights": [
+          "穆敏博物館",
+          "公共桑拿",
+          "湖畔步道"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitfinland.com/en/places-to-go/lakeland/tampere/"
+        ]
+      },
+      {
+        "id": "rovaniemi",
+        "name": "羅瓦涅米",
+        "days": 3,
+        "reason": "北極圈與拉普蘭自然活動適合季節性旅行。",
+        "highlights": [
+          "聖誕老人村",
+          "Arktikum 博物館",
+          "北極圈體驗"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitfinland.com/en/places-to-go/lapland/rovaniemi/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "iceland",
+    "name": "冰島",
+    "region": "歐洲",
+    "combination": "雷克雅維克適合作為南岸及黃金圈基地，阿克雷里可延伸北部自然景觀。環島需長途移動，冬季路況與天氣可能改變行程。",
+    "cities": [
+      {
+        "id": "reykjavik",
+        "name": "雷克雅維克",
+        "days": 2,
+        "reason": "首都的港灣、教堂與博物館適合作為旅行起點。",
+        "highlights": [
+          "哈爾格林姆教堂",
+          "哈帕音樂廳",
+          "老港口"
+        ],
+        "nearby": [
+          {
+            "name": "黃金圈",
+            "days": 1,
+            "reason": "辛格維利爾、間歇泉與黃金瀑布可安排一日。"
+          },
+          {
+            "name": "冰島南岸",
+            "days": 2,
+            "reason": "瀑布與黑沙灘適合留宿延伸，須留意路況。"
+          }
+        ],
+        "sources": [
+          "https://www.visiticeland.com/the-regions/reykjavik-the-capital/"
+        ]
+      },
+      {
+        "id": "akureyri",
+        "name": "阿克雷里",
+        "days": 2,
+        "reason": "北部城市可作為米湖與鑽石圈的基地。",
+        "highlights": [
+          "阿克雷里教堂",
+          "植物園",
+          "港區"
+        ],
+        "nearby": [
+          {
+            "name": "米湖",
+            "days": 1,
+            "reason": "火山地貌與地熱景觀適合北部延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.visiticeland.com/the-regions/the-north/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "ireland",
+    "name": "愛爾蘭",
+    "region": "歐洲",
+    "combination": "都柏林的文學與城堡可搭配戈爾韋的大西洋海岸和科克的南部飲食。西岸景點分散，建議保留交通與天候彈性。",
+    "cities": [
+      {
+        "id": "dublin",
+        "name": "都柏林",
+        "days": 3,
+        "reason": "文學、城堡與酒廠體驗呈現首都文化。",
+        "highlights": [
+          "三一學院",
+          "都柏林城堡",
+          "健力士倉庫"
+        ],
+        "nearby": [
+          {
+            "name": "威克洛山區",
+            "days": 1,
+            "reason": "山林與修道院可作為首都一日延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.ireland.com/en-us/destinations/experiences/dublin/"
+        ]
+      },
+      {
+        "id": "galway",
+        "name": "戈爾韋",
+        "days": 2,
+        "reason": "西岸音樂與彩色街道適合作為大西洋行程基地。",
+        "highlights": [
+          "奎伊街",
+          "西班牙拱門",
+          "河岸步道"
+        ],
+        "nearby": [
+          {
+            "name": "莫赫懸崖",
+            "days": 1,
+            "reason": "西岸懸崖適合從戈爾韋安排一日遊。"
+          }
+        ],
+        "sources": [
+          "https://www.ireland.com/en/destinations/county/galway/galway-city/"
+        ]
+      },
+      {
+        "id": "cork",
+        "name": "科克",
+        "days": 2,
+        "reason": "市場與港灣文化呈現愛爾蘭南部特色。",
+        "highlights": [
+          "英國市場",
+          "聖芬巴主教座堂",
+          "科布海港"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.ireland.com/en/destinations/county/cork/county-cork/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "name": "土耳其",
+    "region": "中東",
+    "combination": "伊斯坦堡的歷史半島可搭配卡帕多奇亞的岩石地貌及安塔利亞的地中海海岸。跨區距離遠，短行程宜聚焦一至兩區並預留航程。",
+    "cities": [
+      {
+        "id": "istanbul",
+        "name": "伊斯坦堡",
+        "days": 4,
+        "reason": "歷史半島、海峽與市場展現跨文化城市特色。",
+        "highlights": [
+          "聖索菲亞大教堂",
+          "藍色清真寺",
+          "托卡比皇宮",
+          "大市集"
+        ],
+        "nearby": [
+          {
+            "name": "王子群島",
+            "days": 1,
+            "reason": "海島街道可由伊斯坦堡搭船延伸。"
+          }
+        ],
+        "sources": [
+          "https://goturkiye.com/branding/press-releases/turkiyes-enchanting-new-year-routes-istanbul-cappadocia-and-antalya"
+        ]
+      },
+      {
+        "id": "cappadocia",
+        "name": "格雷梅",
+        "days": 3,
+        "reason": "卡帕多奇亞的岩石谷地與洞穴建築適合停留探索。",
+        "highlights": [
+          "格雷梅露天博物館",
+          "精靈煙囪",
+          "地下城"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://goturkiye.com/branding/press-releases/turkiyes-enchanting-new-year-routes-istanbul-cappadocia-and-antalya"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "antalya",
+        "name": "安塔利亞",
+        "days": 2,
+        "reason": "地中海海岸與歷史老城提供不同於內陸的體驗。",
+        "highlights": [
+          "卡雷伊奇老城",
+          "哈德良門",
+          "海港"
+        ],
+        "nearby": [
+          {
+            "name": "佩爾蓋古城",
+            "days": 1,
+            "reason": "古羅馬遺址可由安塔利亞延伸。"
+          }
+        ],
+        "sources": [
+          "https://goturkiye.com/branding/press-releases/turkiyes-enchanting-new-year-routes-istanbul-cappadocia-and-antalya"
+        ],
+        "travelDays": 1
+      }
+    ]
+  }
+]

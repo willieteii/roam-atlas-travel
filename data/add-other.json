@@ -1,0 +1,568 @@
+[
+  {
+    "id": "mexico",
+    "name": "墨西哥",
+    "region": "美洲",
+    "combination": "墨西哥城適合博物館與古蹟，瓦哈卡可體驗地方料理與殖民街區。兩地距離較遠，建議預留移動時間。",
+    "cities": [
+      {
+        "id": "mexico-city",
+        "name": "墨西哥城",
+        "reason": "歷史中心與博物館密集，適合首次認識墨西哥文化。",
+        "days": 3,
+        "highlights": [
+          "主廣場",
+          "國立人類學博物館",
+          "科約阿坎"
+        ],
+        "nearby": [
+          {
+            "name": "特奧蒂瓦坎",
+            "days": 1,
+            "reason": "古城金字塔適合安排一日往返。"
+          }
+        ],
+        "sources": [
+          "https://visitmexico.com/en/"
+        ]
+      },
+      {
+        "id": "oaxaca",
+        "name": "瓦哈卡",
+        "reason": "傳統市場、地方料理與歷史街區集中。",
+        "days": 2,
+        "travelDays": 1,
+        "highlights": [
+          "聖多明哥教堂",
+          "瓦哈卡市場",
+          "老城街區"
+        ],
+        "nearby": [
+          {
+            "name": "蒙特阿爾班",
+            "days": 1,
+            "reason": "山丘上的古城遺址適合另留半日到一天。"
+          }
+        ],
+        "sources": [
+          "https://visitmexico.com/en/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brazil",
+    "name": "巴西",
+    "region": "美洲",
+    "combination": "里約的海岸與山景可搭配薩爾瓦多的歷史街區和非裔巴西文化，跨城宜預留航程。",
+    "cities": [
+      {
+        "id": "rio",
+        "name": "里約熱內盧",
+        "reason": "海灘、山景與城市文化兼具。",
+        "days": 3,
+        "highlights": [
+          "基督像",
+          "麵包山",
+          "科帕卡巴納海灘"
+        ],
+        "nearby": [
+          {
+            "name": "蒂茹卡森林",
+            "days": 1,
+            "reason": "森林步道與觀景點可另安排自然行程。"
+          }
+        ],
+        "sources": [
+          "https://www.visitbrasil.com/en/"
+        ]
+      },
+      {
+        "id": "salvador",
+        "name": "薩爾瓦多",
+        "reason": "歷史城區與音樂料理展現地方文化。",
+        "days": 2,
+        "travelDays": 1,
+        "highlights": [
+          "佩洛里尼奧老城",
+          "拉塞達電梯",
+          "海濱街區"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitbrasil.com/en/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "argentina",
+    "name": "阿根廷",
+    "region": "美洲",
+    "combination": "布宜諾斯艾利斯的探戈與街區可搭配門多薩酒鄉，兩地距離長，需預留交通日。",
+    "cities": [
+      {
+        "id": "buenos-aires",
+        "name": "布宜諾斯艾利斯",
+        "reason": "歷史街區、咖啡館與探戈文化適合初訪。",
+        "days": 3,
+        "highlights": [
+          "五月廣場",
+          "聖特爾莫",
+          "雷科萊塔"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://argentina.travel/en/about-argentina"
+        ]
+      },
+      {
+        "id": "mendoza",
+        "name": "門多薩",
+        "reason": "安地斯山景與葡萄酒產區相互輝映。",
+        "days": 2,
+        "travelDays": 1,
+        "highlights": [
+          "聖馬丁公園",
+          "酒莊",
+          "獨立廣場"
+        ],
+        "nearby": [
+          {
+            "name": "烏科谷",
+            "days": 1,
+            "reason": "葡萄園與山景適合延伸一日。"
+          }
+        ],
+        "sources": [
+          "https://argentina.travel/en/about-argentina"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peru",
+    "name": "秘魯",
+    "region": "美洲",
+    "combination": "利馬的海岸料理與庫斯科的印加文化互補。庫斯科海拔較高，應留時間適應並預約馬丘比丘。",
+    "cities": [
+      {
+        "id": "lima",
+        "name": "利馬",
+        "reason": "海岸街區與博物館呈現秘魯文化及飲食。",
+        "days": 2,
+        "highlights": [
+          "武器廣場",
+          "拉爾科博物館",
+          "米拉弗洛雷斯"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.peru.travel/destinations/cusco"
+        ]
+      },
+      {
+        "id": "cusco",
+        "name": "庫斯科",
+        "reason": "印加古城是前往聖谷與馬丘比丘的基地。",
+        "days": 3,
+        "travelDays": 1,
+        "highlights": [
+          "武器廣場",
+          "太陽神殿",
+          "薩克塞華曼"
+        ],
+        "nearby": [
+          {
+            "name": "馬丘比丘",
+            "days": 2,
+            "reason": "需預留交通、住宿與遺址參觀時間。"
+          },
+          {
+            "name": "聖谷",
+            "days": 1,
+            "reason": "皮薩克與奧揚泰坦博適合另留一天。"
+          }
+        ],
+        "sources": [
+          "https://www.peru.travel/destinations/cusco"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "name": "智利",
+    "region": "美洲",
+    "combination": "聖地牙哥與瓦爾帕萊索可串聯城市和港灣。阿塔卡馬距離遙遠，另留航程與適應時間。",
+    "cities": [
+      {
+        "id": "santiago",
+        "name": "聖地牙哥",
+        "reason": "首都街區與安地斯山景適合認識智利中部。",
+        "days": 2,
+        "highlights": [
+          "武器廣場",
+          "拉斯塔里亞街區",
+          "聖克里斯托瓦爾山"
+        ],
+        "nearby": [
+          {
+            "name": "瓦爾帕萊索",
+            "days": 1,
+            "reason": "彩色山城與港口街區適合一日遊。"
+          },
+          {
+            "name": "卡薩布蘭卡谷",
+            "days": 1,
+            "reason": "葡萄酒產區適合另留一天。"
+          }
+        ],
+        "sources": [
+          "https://chile.travel/"
+        ]
+      },
+      {
+        "id": "san-pedro",
+        "name": "聖佩德羅德阿塔卡馬",
+        "reason": "沙漠鹽湖與地熱景觀適合自然旅行。",
+        "days": 2,
+        "travelDays": 1,
+        "highlights": [
+          "月亮谷",
+          "塔蒂奧間歇泉",
+          "阿塔卡馬鹽湖"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://chile.travel/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "name": "埃及",
+    "region": "非洲",
+    "combination": "開羅與吉薩適合先看古蹟，再往盧克索欣賞尼羅河谷神殿。南北移動需留交通時間。",
+    "cities": [
+      {
+        "id": "cairo",
+        "name": "開羅",
+        "reason": "博物館、老城與鄰近金字塔是初訪重點。",
+        "days": 3,
+        "highlights": [
+          "吉薩金字塔",
+          "獅身人面像",
+          "歷史開羅"
+        ],
+        "nearby": [
+          {
+            "name": "薩卡拉",
+            "days": 1,
+            "reason": "階梯金字塔與古墓適合另留一天。"
+          }
+        ],
+        "sources": [
+          "https://www.experienceegypt.eg/en/Region/12/the-nile"
+        ]
+      },
+      {
+        "id": "luxor",
+        "name": "盧克索",
+        "reason": "東西岸神殿與墓葬集中，適合深入古埃及歷史。",
+        "days": 3,
+        "travelDays": 1,
+        "highlights": [
+          "卡納克神殿",
+          "盧克索神殿",
+          "帝王谷"
+        ],
+        "nearby": [
+          {
+            "name": "阿斯旺",
+            "days": 2,
+            "reason": "菲萊神殿與尼羅河景需額外交通及住宿。"
+          }
+        ],
+        "sources": [
+          "https://www.experienceegypt.eg/en/Region/12/the-nile"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "morocco",
+    "name": "摩洛哥",
+    "region": "非洲",
+    "combination": "馬拉喀什與非斯的老城、市集和工藝各有特色。兩城間移動較長，沙漠延伸需額外多日。",
+    "cities": [
+      {
+        "id": "marrakesh",
+        "name": "馬拉喀什",
+        "reason": "老城市集、宮殿與花園是經典體驗。",
+        "days": 3,
+        "highlights": [
+          "傑馬夫納廣場",
+          "巴伊亞宮",
+          "馬約爾花園"
+        ],
+        "nearby": [
+          {
+            "name": "索維拉",
+            "days": 1,
+            "reason": "海岸老城可作為一日延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.visitmorocco.com/en/travel/marrakesh"
+        ]
+      },
+      {
+        "id": "fes",
+        "name": "非斯",
+        "reason": "古城巷弄與傳統工藝值得慢遊。",
+        "days": 2,
+        "travelDays": 1,
+        "highlights": [
+          "非斯古城",
+          "布伊納尼亞神學院",
+          "皮革工坊"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitmorocco.com/en/travel/marrakesh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "south-africa",
+    "name": "南非",
+    "region": "非洲",
+    "combination": "開普敦的海岸與桌山可搭配約翰尼斯堡的歷史文化，若加克魯格需預留交通與住宿。",
+    "cities": [
+      {
+        "id": "cape-town",
+        "name": "開普敦",
+        "reason": "山海景觀與城市文化適合首次造訪。",
+        "days": 3,
+        "highlights": [
+          "桌山",
+          "海濱碼頭",
+          "好望角"
+        ],
+        "nearby": [
+          {
+            "name": "波卡普",
+            "days": 1,
+            "reason": "彩色街區與文化導覽適合放慢步調延伸。"
+          }
+        ],
+        "sources": [
+          "https://www.capetown.travel/"
+        ]
+      },
+      {
+        "id": "johannesburg",
+        "name": "約翰尼斯堡",
+        "reason": "種族隔離歷史博物館與索韋托呈現城市歷史。",
+        "days": 2,
+        "travelDays": 1,
+        "highlights": [
+          "種族隔離博物館",
+          "憲法山",
+          "索韋托"
+        ],
+        "nearby": [
+          {
+            "name": "克魯格國家公園",
+            "days": 3,
+            "reason": "野生動物觀察需安排交通與園區住宿。"
+          }
+        ],
+        "sources": [
+          "https://www.southafrica.net/gl/en/travel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kenya",
+    "name": "肯亞",
+    "region": "非洲",
+    "combination": "奈洛比可作為野生動物旅行基地，再前往馬賽馬拉安排多日觀察。園區交通和住宿需提前規劃。",
+    "cities": [
+      {
+        "id": "nairobi",
+        "name": "奈洛比",
+        "reason": "城市博物館與近郊野生動物園提供文化和自然體驗。",
+        "days": 2,
+        "highlights": [
+          "奈洛比國家公園",
+          "肯亞國家博物館",
+          "長頸鹿中心"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://magicalkenya.com/"
+        ]
+      },
+      {
+        "id": "maasai-mara",
+        "name": "馬賽馬拉",
+        "reason": "保護區適合多日野生動物觀察。",
+        "days": 3,
+        "travelDays": 1,
+        "highlights": [
+          "草原獵遊",
+          "野生動物觀察",
+          "保護區景觀"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://magicalkenya.com/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uae",
+    "name": "阿聯酋",
+    "region": "中東",
+    "combination": "杜拜的現代地標與阿布達比的博物館、清真寺互補，可安排兩城短程串聯。",
+    "cities": [
+      {
+        "id": "dubai",
+        "name": "杜拜",
+        "reason": "現代天際線與舊城市集形成鮮明對比。",
+        "days": 3,
+        "highlights": [
+          "哈里發塔",
+          "法希迪歷史區",
+          "黃金市集"
+        ],
+        "nearby": [
+          {
+            "name": "沙漠體驗",
+            "days": 1,
+            "reason": "沙丘與夜間活動可另留半日至一天。"
+          }
+        ],
+        "sources": [
+          "https://www.visitdubai.com/en/explore-dubai"
+        ]
+      },
+      {
+        "id": "abu-dhabi",
+        "name": "阿布達比",
+        "reason": "博物館與清真寺適合文化旅行。",
+        "days": 2,
+        "highlights": [
+          "謝赫扎耶德大清真寺",
+          "羅浮宮阿布達比",
+          "總統府"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitabudhabi.ae/en"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jordan",
+    "name": "約旦",
+    "region": "中東",
+    "combination": "安曼的歷史街區可搭配佩特拉岩窟遺址與瓦地倫沙漠，建議分段住宿並預留陸路交通。",
+    "cities": [
+      {
+        "id": "amman",
+        "name": "安曼",
+        "reason": "山城古蹟與市集是認識約旦的起點。",
+        "days": 2,
+        "highlights": [
+          "城堡山",
+          "羅馬劇場",
+          "老城市集"
+        ],
+        "nearby": [
+          {
+            "name": "傑拉什",
+            "days": 1,
+            "reason": "羅馬遺跡適合一日往返。"
+          }
+        ],
+        "sources": [
+          "https://international.visitjordan.com/"
+        ]
+      },
+      {
+        "id": "petra",
+        "name": "佩特拉",
+        "reason": "岩壁雕刻的古城適合完整步行探索。",
+        "days": 2,
+        "travelDays": 1,
+        "highlights": [
+          "蛇道",
+          "寶庫",
+          "修道院"
+        ],
+        "nearby": [
+          {
+            "name": "瓦地倫",
+            "days": 1,
+            "reason": "沙漠地景可安排一晚住宿。"
+          }
+        ],
+        "sources": [
+          "https://international.visitjordan.com/wheretogo/petra/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oman",
+    "name": "阿曼",
+    "region": "中東",
+    "combination": "馬斯喀特的海岸與市集可串聯尼茲瓦的古堡及內陸山景，自駕或包車需預留移動時間。",
+    "cities": [
+      {
+        "id": "muscat",
+        "name": "馬斯喀特",
+        "reason": "海岸市集與博物館展現阿曼歷史。",
+        "days": 2,
+        "highlights": [
+          "穆特拉市集",
+          "蘇丹卡布斯大清真寺",
+          "阿曼國家博物館"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://experienceoman.om/destinations/muscat"
+        ]
+      },
+      {
+        "id": "nizwa",
+        "name": "尼茲瓦",
+        "reason": "古堡與傳統市集適合認識內陸文化。",
+        "days": 2,
+        "highlights": [
+          "尼茲瓦堡",
+          "尼茲瓦市集",
+          "古城街區"
+        ],
+        "nearby": [
+          {
+            "name": "沙姆斯山",
+            "days": 1,
+            "reason": "山區峽谷景觀需額外安排交通。"
+          }
+        ],
+        "sources": [
+          "https://booking.experienceoman.om/en/destination/om1"
+        ]
+      }
+    ]
+  }
+]
