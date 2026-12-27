@@ -1,0 +1,45 @@
+# 漫遊圖集 Roam Atlas
+
+繁體中文旅行探索與行程規劃網站。以首次造訪為主，提供城市搭配理由、周邊順遊建議及不同天數的每日安排。
+
+## 啟動
+
+需要 Node.js 18 以上。
+
+```powershell
+npm run dev
+```
+
+開啟 http://localhost:5173 。可透過 `PORT` 環境變數更改連接埠。
+
+```powershell
+npm test
+npm run build
+```
+
+建置結果位於 `dist/`。可使用靜態網站伺服器部署，或設定 `SERVE_DIR=dist` 後執行 `node server.mjs`。
+
+## GitHub Pages
+
+推送至 `main` 後，GitHub Actions 會執行測試、建置並發布至
+https://willieteii.github.io/roam-atlas-travel/ 。
+部署設定位於 `.github/workflows/pages.yml`，網站檔案使用相對路徑以支援專案網址。
+
+## 功能
+
+- 探索 16 國、42 座首次旅遊推薦城市，依洲別篩選並搜尋國家、城市及景點。
+- 查看城市特色、搭配理由、周邊推薦、建議天數及旅遊資訊來源。
+- 選擇精華遊、城市遊、完整遊，或自行調整天數。天數不足時顯示未納入的景點及原因。
+- 收藏目的地與儲存行程，資料保存在目前瀏覽器的 localStorage。
+- 插畫由本地 SVG 產生，網站可離線執行。
+
+## 資料與程式
+
+- `data/research.json` 為旅遊資料原稿，`data/schema.md` 說明欄位。
+- 修改原稿後執行 `node scripts/organize.mjs`，驗證並產生網站使用的 `data/destinations.json`。
+- `src/combos.js` 保存城市組合推薦理由。
+- `src/itinerary.js` 依城市停留天數與周邊優先順序產生每日安排。
+- `src/main.js`、`src/style.css` 與 `src/art.js` 分別負責介面、樣式與插畫。
+- `scripts/browser-smoke.mjs` 可使用本機 Edge 測試篩選、行程與儲存功能。其他瀏覽器可設定 `BROWSER_PATH`。
+
+行程天數為規劃估算，跨城交通、航班、季節及開放時間需依實際日期確認。

@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "austria",
+    "name": "奧地利",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "vienna",
+        "name": "維也納",
+        "reason": "帝國宮殿、音樂與咖啡館，適合作為文化旅行起點。",
+        "days": 3,
+        "highlights": [
+          "美泉宮",
+          "霍夫堡",
+          "聖史蒂芬主教座堂"
+        ],
+        "nearby": [
+          {
+            "name": "布拉提斯拉瓦",
+            "priority": 3,
+            "highlights": [
+              "舊城廣場",
+              "布拉提斯拉瓦城堡"
+            ],
+            "reason": "跨境老城，可安排一日往返。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.austria.info/en-us/recommendations/discover-austria/all-of-austria-by-train/"
+        ]
+      },
+      {
+        "id": "salzburg",
+        "name": "薩爾茲堡",
+        "reason": "巴洛克古城與阿爾卑斯山景，適合串聯湖區。",
+        "days": 2,
+        "highlights": [
+          "米拉貝爾宮",
+          "薩爾茲堡要塞",
+          "莫札特出生地"
+        ],
+        "nearby": [
+          {
+            "name": "哈修塔特",
+            "priority": 1,
+            "highlights": [
+              "湖畔步道",
+              "哈修塔特老城"
+            ],
+            "reason": "湖畔古鎮與山景，建議留一天。",
+            "days": 1
+          },
+          {
+            "name": "貝西特斯加登與國王湖",
+            "priority": 2,
+            "highlights": [
+              "國王湖遊船",
+              "貝西特斯加登山區"
+            ],
+            "reason": "德國山區與湖泊，交通及船程需預留時間。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.austria.info/en-us/recommendations/discover-austria/all-of-austria-by-train/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "japan",
+    "name": "日本",
+    "region": "亞洲",
+    "cities": [
+      {
+        "id": "tokyo",
+        "name": "東京",
+        "reason": "現代街區與傳統寺社並存，交通選擇豐富。",
+        "days": 3,
+        "highlights": [
+          "淺草",
+          "明治神宮",
+          "澀谷"
+        ],
+        "nearby": [
+          {
+            "name": "箱根",
+            "reason": "溫泉與富士山景，過夜較悠閒。",
+            "days": 2
+          },
+          {
+            "name": "日光",
+            "reason": "東照宮與山林景色，可安排一日。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.japan.travel/en/gc/tips/"
+        ]
+      },
+      {
+        "id": "kyoto",
+        "name": "京都",
+        "reason": "寺院庭園與歷史街道集中，適合慢遊。",
+        "days": 3,
+        "highlights": [
+          "清水寺",
+          "伏見稻荷",
+          "嵐山"
+        ],
+        "nearby": [
+          {
+            "name": "奈良",
+            "reason": "東大寺與奈良公園適合一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.japan.travel/en/gc/tips/"
+        ]
+      },
+      {
+        "id": "osaka",
+        "name": "大阪",
+        "reason": "美食與商業街區鮮明，適合關西基地。",
+        "days": 2,
+        "highlights": [
+          "大阪城",
+          "道頓堀",
+          "黑門市場"
+        ],
+        "nearby": [
+          {
+            "name": "姬路",
+            "reason": "以姬路城為主的一日行程。",
+            "days": 1
+          },
+          {
+            "name": "神戶",
+            "reason": "港灣與美食可搭配半日至一日。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.japan.travel/en/destinations/kansai/osaka/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "italy",
+    "name": "義大利",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "rome",
+        "name": "羅馬",
+        "reason": "古羅馬遺跡與文藝復興藝術集中，適合首次造訪。",
+        "days": 3,
+        "highlights": [
+          "競技場",
+          "萬神殿",
+          "梵蒂岡博物館"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.italia.it/en/lazio/rome/things-to-do/rome-the-eternal-city"
+        ]
+      },
+      {
+        "id": "florence",
+        "name": "佛羅倫斯",
+        "reason": "文藝復興藝術與托斯卡尼生活是主要亮點。",
+        "days": 2,
+        "highlights": [
+          "烏菲茲美術館",
+          "聖母百花大教堂",
+          "老橋"
+        ],
+        "nearby": [
+          {
+            "name": "比薩",
+            "reason": "斜塔與奇蹟廣場適合半日至一日。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.italia.it/en/italy/grandi-destinazioni-italiane"
+        ]
+      },
+      {
+        "id": "venice",
+        "name": "威尼斯",
+        "reason": "水道與歷史建築構成獨特城市景觀。",
+        "days": 2,
+        "highlights": [
+          "聖馬可廣場",
+          "總督宮",
+          "大運河"
+        ],
+        "nearby": [
+          {
+            "name": "布拉諾島",
+            "reason": "彩色漁村可與潟湖島嶼串聯。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.italia.it/en/italy/grandi-destinazioni-italiane"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "name": "法國",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "paris",
+        "name": "巴黎",
+        "reason": "博物館、街區與河岸景觀兼具，適合首次法國旅行。",
+        "days": 4,
+        "highlights": [
+          "羅浮宮",
+          "艾菲爾鐵塔",
+          "蒙馬特"
+        ],
+        "nearby": [
+          {
+            "name": "凡爾賽",
+            "reason": "宮殿與花園需要較完整的一天。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.france.fr/en/destination/paris/"
+        ]
+      },
+      {
+        "id": "strasbourg",
+        "name": "史特拉斯堡",
+        "reason": "德法交融的老城與運河街景，適合作為亞爾薩斯基地。",
+        "days": 2,
+        "highlights": [
+          "小法國",
+          "主教座堂"
+        ],
+        "nearby": [
+          {
+            "name": "柯瑪",
+            "reason": "彩色木構屋與運河適合一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.france.fr/en/destination/strasbourg/"
+        ]
+      },
+      {
+        "id": "nice",
+        "name": "尼斯",
+        "reason": "地中海海岸與老城美食，適合南法慢遊。",
+        "days": 2,
+        "highlights": [
+          "英國人散步大道",
+          "尼斯老城",
+          "城堡山"
+        ],
+        "nearby": [
+          {
+            "name": "埃茲",
+            "reason": "山城與海景可搭配半日至一日。",
+            "days": 1
+          },
+          {
+            "name": "摩納哥",
+            "reason": "港灣與王宮適合一日往返。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.france.fr/en/destination/nice/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "switzerland",
+    "name": "瑞士",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "lucerne",
+        "name": "琉森",
+        "reason": "湖畔古城與山岳交通便利，適合體驗瑞士景觀。",
+        "days": 2,
+        "highlights": [
+          "卡貝爾橋",
+          "琉森湖"
+        ],
+        "nearby": [
+          {
+            "name": "皮拉圖斯山",
+            "reason": "登山交通與山景需預留一天，視天候調整。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.myswitzerland.com/en-ch/experiences/experience-tour/highlights-by-train-bus-and-boat/grand-train-tour-of-switzerland/travel-suggestions-1/top-attractions-tour/"
+        ]
+      },
+      {
+        "id": "interlaken",
+        "name": "因特拉肯",
+        "reason": "位於兩湖之間，適合作為少女峰地區基地。",
+        "days": 2,
+        "highlights": [
+          "圖恩湖",
+          "布里恩茲湖"
+        ],
+        "nearby": [
+          {
+            "name": "少女峰地區",
+            "reason": "山區交通與觀景需至少一天。",
+            "days": 1
+          },
+          {
+            "name": "格林德瓦",
+            "reason": "山村步道與纜車適合一日。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.myswitzerland.com/en-ch/experiences/experience-tour/highlights-by-train-bus-and-boat/grand-train-tour-of-switzerland/travel-suggestions-1/top-attractions-tour/"
+        ]
+      },
+      {
+        "id": "zurich",
+        "name": "蘇黎世",
+        "reason": "湖畔老城與美術館適合作為抵達或離境城市。",
+        "days": 1,
+        "highlights": [
+          "老城",
+          "林登霍夫",
+          "蘇黎世湖"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.myswitzerland.com/en-ch/experiences/experience-tour/highlights-by-train-bus-and-boat/grand-train-tour-of-switzerland/travel-suggestions-1/top-attractions-tour/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spain",
+    "name": "西班牙",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "madrid",
+        "name": "馬德里",
+        "reason": "皇宮、美術館與小吃街區適合城市漫遊。",
+        "days": 3,
+        "highlights": [
+          "普拉多美術館",
+          "皇宮",
+          "麗池公園"
+        ],
+        "nearby": [
+          {
+            "name": "托雷多",
+            "reason": "歷史山城適合一日遊。",
+            "days": 1
+          },
+          {
+            "name": "塞哥維亞",
+            "reason": "水道橋與城堡適合一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.spain.info/en/destination/madrid/",
+          "https://www.spain.info/en/route/9-days-madrid-barcelona-surroundings/"
+        ]
+      },
+      {
+        "id": "barcelona",
+        "name": "巴塞隆納",
+        "reason": "高第建築與海岸街區有鮮明特色。",
+        "days": 3,
+        "highlights": [
+          "聖家堂",
+          "奎爾公園",
+          "哥德區"
+        ],
+        "nearby": [
+          {
+            "name": "蒙塞拉特",
+            "reason": "山中修道院需預留一天。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.spain.info/en/route/9-days-madrid-barcelona-surroundings/"
+        ]
+      },
+      {
+        "id": "seville",
+        "name": "塞維亞",
+        "reason": "安達魯西亞宮殿與佛朗明哥文化值得體驗。",
+        "days": 2,
+        "highlights": [
+          "王宮",
+          "西班牙廣場",
+          "主教座堂"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.spain.info/en/destination/seville/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "korea",
+    "name": "韓國",
+    "region": "亞洲",
+    "cities": [
+      {
+        "id": "seoul",
+        "name": "首爾",
+        "reason": "宮殿、傳統市場與潮流街區兼具。",
+        "days": 3,
+        "highlights": [
+          "景福宮",
+          "北村韓屋村",
+          "明洞"
+        ],
+        "nearby": [
+          {
+            "name": "水原",
+            "reason": "華城與行宮適合一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?cotCntsNo=2"
+        ]
+      },
+      {
+        "id": "busan",
+        "name": "釜山",
+        "reason": "海岸景觀與海鮮市場帶來不同城市體驗。",
+        "days": 2,
+        "highlights": [
+          "海雲台",
+          "甘川文化村",
+          "札嘎其市場"
+        ],
+        "nearby": [
+          {
+            "name": "慶州",
+            "reason": "古都遺跡建議安排一天。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=465&vcontsId=140637"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uk",
+    "name": "英國",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "london",
+        "name": "倫敦",
+        "reason": "博物館、王室歷史與劇場文化豐富。",
+        "days": 4,
+        "highlights": [
+          "大英博物館",
+          "西敏宮",
+          "倫敦塔"
+        ],
+        "nearby": [
+          {
+            "name": "溫莎",
+            "reason": "城堡與小鎮適合一日往返。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.visitbritain.com/en/destinations/england/london"
+        ]
+      },
+      {
+        "id": "edinburgh",
+        "name": "愛丁堡",
+        "reason": "古城與城堡依山而建，街道景觀鮮明。",
+        "days": 2,
+        "highlights": [
+          "愛丁堡城堡",
+          "皇家一英里",
+          "卡爾頓山"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitbritain.com/en/destinations/scotland/edinburgh"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "germany",
+    "name": "德國",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "berlin",
+        "name": "柏林",
+        "reason": "近代歷史與當代藝術並存。",
+        "days": 3,
+        "highlights": [
+          "布蘭登堡門",
+          "博物館島",
+          "東邊畫廊"
+        ],
+        "nearby": [
+          {
+            "name": "波茲坦",
+            "reason": "宮殿與花園適合一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.germany.travel/en/inspiring-germany/berlin.html"
+        ]
+      },
+      {
+        "id": "munich",
+        "name": "慕尼黑",
+        "reason": "巴伐利亞文化、美食與近郊山景兼具。",
+        "days": 2,
+        "highlights": [
+          "瑪麗恩廣場",
+          "寧芬堡宮",
+          "英國花園"
+        ],
+        "nearby": [
+          {
+            "name": "新天鵝堡",
+            "reason": "山區城堡交通需預留一天。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.germany.travel/en/cities-culture/germanys-metropolises-of-millions.html"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "thailand",
+    "name": "泰國",
+    "region": "亞洲",
+    "cities": [
+      {
+        "id": "bangkok",
+        "name": "曼谷",
+        "reason": "寺廟、水岸與夜市適合初訪體驗。",
+        "days": 3,
+        "highlights": [
+          "大皇宮",
+          "鄭王廟",
+          "唐人街"
+        ],
+        "nearby": [
+          {
+            "name": "大城",
+            "reason": "歷史遺址分散，建議一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.tourismthailand.org/Destinations/Provinces/Phuket/219"
+        ]
+      },
+      {
+        "id": "chiang-mai",
+        "name": "清邁",
+        "reason": "蘭納古城與山林文化適合悠閒探索。",
+        "days": 2,
+        "highlights": [
+          "古城寺廟",
+          "素帖山",
+          "週末步行街"
+        ],
+        "nearby": [
+          {
+            "name": "茵他儂山",
+            "reason": "山林行程需預留一天。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.tourismthailand.org/Destinations/Provinces/Phuket/101"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "phuket",
+        "name": "普吉島",
+        "reason": "海灘與海島活動適合休閒度假。",
+        "days": 2,
+        "highlights": [
+          "普吉老城",
+          "芭東海灘"
+        ],
+        "nearby": [
+          {
+            "name": "攀牙灣",
+            "reason": "石灰岩海景適合船遊一天。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.tourismthailand.org/Articles/year-round-trips-to-the-beautiful-seas-around-thailand"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "name": "葡萄牙",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "lisbon",
+        "name": "里斯本",
+        "reason": "河岸古城、磁磚建築與電車街景適合初訪。",
+        "days": 3,
+        "highlights": [
+          "貝倫塔",
+          "阿爾法瑪",
+          "商業廣場"
+        ],
+        "nearby": [
+          {
+            "name": "辛特拉",
+            "reason": "宮殿與山林分散，建議留一天。",
+            "days": 1
+          },
+          {
+            "name": "卡斯凱什",
+            "reason": "海岸小鎮適合半日至一日。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.visitportugal.com/en/content/what-to-do-near-lisbon"
+        ]
+      },
+      {
+        "id": "porto",
+        "name": "波多",
+        "reason": "杜羅河岸與酒窖展現北葡萄牙特色。",
+        "days": 2,
+        "highlights": [
+          "里貝拉",
+          "路易一世大橋",
+          "酒窖"
+        ],
+        "nearby": [
+          {
+            "name": "杜羅河谷",
+            "reason": "葡萄園景色適合一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.visitportugal.com/en/content/what-to-do-near-lisbon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "greece",
+    "name": "希臘",
+    "region": "歐洲",
+    "cities": [
+      {
+        "id": "athens",
+        "name": "雅典",
+        "reason": "衛城與考古博物館串起古希臘歷史。",
+        "days": 3,
+        "highlights": [
+          "雅典衛城",
+          "衛城博物館",
+          "普拉卡"
+        ],
+        "nearby": [
+          {
+            "name": "德爾菲",
+            "reason": "古代神諭遺址與山景需安排一天。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.visitgreece.gr/en"
+        ]
+      },
+      {
+        "id": "santorini",
+        "name": "聖托里尼",
+        "reason": "火山海灣與白色村落是愛琴海經典景觀。",
+        "days": 2,
+        "highlights": [
+          "伊亞",
+          "費拉",
+          "火山海灣"
+        ],
+        "nearby": [
+          {
+            "name": "火山與溫泉船遊",
+            "reason": "船遊可另留半日至一日，視天候。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.visitgreece.gr/en"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "thessaloniki",
+        "name": "塞薩洛尼基",
+        "reason": "拜占庭教堂與海濱美食展現北希臘風貌。",
+        "days": 2,
+        "highlights": [
+          "白塔",
+          "亞里斯多德廣場",
+          "聖迪米特里教堂"
+        ],
+        "nearby": [],
+        "sources": [
+          "https://www.visitgreece.gr/en"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "usa",
+    "name": "美國",
+    "region": "美洲",
+    "cities": [
+      {
+        "id": "new-york",
+        "name": "紐約",
+        "reason": "博物館、劇場與摩天樓街景兼具。",
+        "days": 4,
+        "highlights": [
+          "中央公園",
+          "大都會藝術博物館",
+          "自由女神像"
+        ],
+        "nearby": [
+          {
+            "name": "布魯克林",
+            "reason": "橋梁與街區可另留半日至一日。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.visittheusa.com/destinations/california/san-francisco/"
+        ]
+      },
+      {
+        "id": "san-francisco",
+        "name": "舊金山",
+        "reason": "金門大橋、纜車與海灣街區景觀鮮明。",
+        "days": 3,
+        "highlights": [
+          "金門大橋",
+          "惡魔島",
+          "纜車"
+        ],
+        "nearby": [
+          {
+            "name": "優勝美地",
+            "reason": "往返交通長，建議至少兩天並住宿。",
+            "days": 2
+          }
+        ],
+        "sources": [
+          "https://www.visittheusa.com/destinations/california/san-francisco/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "canada",
+    "name": "加拿大",
+    "region": "美洲",
+    "cities": [
+      {
+        "id": "vancouver",
+        "name": "溫哥華",
+        "reason": "海港城市與山林步道距離近。",
+        "days": 3,
+        "highlights": [
+          "史丹利公園",
+          "格蘭維爾島",
+          "煤氣鎮"
+        ],
+        "nearby": [
+          {
+            "name": "維多利亞",
+            "reason": "渡輪往返耗時，建議一天以上。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://travel.destinationcanada.com/en-ca/things-to-do/canadas-vibrant-cities-coast-to-coast"
+        ]
+      },
+      {
+        "id": "toronto",
+        "name": "多倫多",
+        "reason": "湖畔都會與多元街區適合城市探索。",
+        "days": 3,
+        "highlights": [
+          "加拿大國家電視塔",
+          "皇家安大略博物館",
+          "聖羅倫斯市場"
+        ],
+        "nearby": [
+          {
+            "name": "尼加拉瀑布",
+            "reason": "瀑布與周邊交通適合一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://travel.destinationcanada.com/en-ca/things-to-do/canadas-vibrant-cities-coast-to-coast"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "montreal",
+        "name": "蒙特婁",
+        "reason": "法語文化、老城與餐飲帶來獨特體驗。",
+        "days": 2,
+        "highlights": [
+          "舊蒙特婁",
+          "皇家山",
+          "聖母聖殿"
+        ],
+        "nearby": [
+          {
+            "name": "魁北克市",
+            "reason": "歷史城區值得留一天，過夜更從容。",
+            "days": 2
+          }
+        ],
+        "sources": [
+          "https://travel.destinationcanada.com/en-ca/things-to-do/canadas-vibrant-cities-coast-to-coast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "australia",
+    "name": "澳洲",
+    "region": "大洋洲",
+    "cities": [
+      {
+        "id": "sydney",
+        "name": "雪梨",
+        "reason": "港灣地標、海灘與步道可在城市內體驗。",
+        "days": 3,
+        "highlights": [
+          "雪梨歌劇院",
+          "海港大橋",
+          "邦代海灘"
+        ],
+        "nearby": [
+          {
+            "name": "藍山",
+            "reason": "山林步道與觀景點建議一天。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.australia.com/en-us/travel-inspiration/where-to-visit.html"
+        ]
+      },
+      {
+        "id": "melbourne",
+        "name": "墨爾本",
+        "reason": "巷弄咖啡館、市集與藝文街區值得慢遊。",
+        "days": 3,
+        "highlights": [
+          "福林德斯車站",
+          "維多利亞女王市場",
+          "塗鴉巷"
+        ],
+        "nearby": [
+          {
+            "name": "大洋路",
+            "reason": "海岸公路較適合兩天自駕或參團。",
+            "days": 2
+          }
+        ],
+        "sources": [
+          "https://www.australia.com/en-us/travel-inspiration/where-to-visit.html"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "brisbane",
+        "name": "布里斯本",
+        "reason": "河岸公園與亞熱帶城市生活節奏悠閒。",
+        "days": 2,
+        "highlights": [
+          "南岸公園",
+          "袋鼠角",
+          "昆士蘭美術館"
+        ],
+        "nearby": [
+          {
+            "name": "黃金海岸",
+            "reason": "海灘與主題樂園可安排一至兩天。",
+            "days": 2
+          }
+        ],
+        "sources": [
+          "https://www.australia.com/en-us/travel-inspiration/where-to-visit.html"
+        ],
+        "travelDays": 1
+      }
+    ]
+  },
+  {
+    "id": "new-zealand",
+    "name": "紐西蘭",
+    "region": "大洋洲",
+    "cities": [
+      {
+        "id": "auckland",
+        "name": "奧克蘭",
+        "reason": "海港、火山丘與島嶼適合作為北島起點。",
+        "days": 2,
+        "highlights": [
+          "天空塔",
+          "維亞達克特港",
+          "伊甸山"
+        ],
+        "nearby": [
+          {
+            "name": "懷赫科島",
+            "reason": "葡萄園與海岸適合一日遊。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.newzealand.com/int/feature/auckland-to-queenstown-highlights-itinerary/"
+        ]
+      },
+      {
+        "id": "queenstown",
+        "name": "皇后鎮",
+        "reason": "湖泊與山岳景色適合戶外活動。",
+        "days": 3,
+        "highlights": [
+          "瓦卡蒂普湖",
+          "天空纜車",
+          "箭鎮"
+        ],
+        "nearby": [
+          {
+            "name": "米佛峽灣",
+            "reason": "長途交通需預留一整天，視天候。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.newzealand.com/int/feature/auckland-to-queenstown-highlights-itinerary/"
+        ],
+        "travelDays": 1
+      },
+      {
+        "id": "christchurch",
+        "name": "基督城",
+        "reason": "花園城市與南島門戶適合作為自駕起點。",
+        "days": 2,
+        "highlights": [
+          "植物園",
+          "河濱市集",
+          "紙教堂"
+        ],
+        "nearby": [
+          {
+            "name": "阿卡羅阿",
+            "reason": "港灣風景適合一日往返。",
+            "days": 1
+          }
+        ],
+        "sources": [
+          "https://www.newzealand.com/int/feature/auckland-to-queenstown-highlights-itinerary/"
+        ],
+        "travelDays": 1
+      }
+    ]
+  }
+]
