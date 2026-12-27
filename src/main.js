@@ -1,6 +1,7 @@
 import { landscape } from './art.js';
 import { buildItinerary, getTripOptions } from './itinerary.js';
 import { combos } from './combos.js';
+import { createJournal } from './journal.js';
 
 const app = document.querySelector('#app');
 const icons = {
@@ -29,9 +30,13 @@ const sumDays = c => c.cities.reduce((n, x, i) => n + x.days + (i ? x.travelDays
 const maxDays = c => sumDays(c) + c.cities.reduce((n, x) => n + x.nearby.reduce((m, p) => m + p.days, 0), 0);
 const dayRange = c => sumDays(c) === maxDays(c) ? `${sumDays(c)} 天` : `${sumDays(c)}–${maxDays(c)} 天`;
 const route = () => location.hash.slice(2) || 'explore';
+const journal = createJournal({escape,icon,getCountries:() => countries,refresh:renderJournal});
+function renderJournal() {
+  app.innerHTML = header('journal') + journal.view();
+}
 
 function header(active) {
-  const nav = [['explore','旅遊探索'],['planner','行程規劃'],['favorites','收藏清單']];
+  const nav = [['explore','旅遊探索'],['planner','行程規劃'],['favorites','收藏清單'],['journal','旅遊足跡']];
   return `<header class="site-header"><div class="header-inner">
     <a class="brand" href="#/explore" aria-label="漫遊圖集首頁"><span class="brand-mark">${icon('compass', 30)}</span><span class="brand-name">漫遊圖集 <small>ROAM ATLAS</small></span></a>
     <nav aria-label="主選單">${nav.map(([key,label]) => `<a href="#/${key}" class="${active === key ? 'active' : ''}">${label}</a>`).join('')}</nav>
@@ -126,6 +131,7 @@ function collection(kind) {
 function render() {
   const current = route();
   if (current.startsWith('country/')) detail(byId(current.split('/')[1]));
+  else if (current === 'journal') renderJournal();
   else if (current === 'planner' || current === 'favorites') collection(current);
   else explore();
   window.scrollTo(0,0);
@@ -133,7 +139,10 @@ function render() {
 document.addEventListener('input', e => {
   if (e.target.id === 'search') { query = e.target.value; renderCards(); }
 });
+document.addEventListener('submit', e => journal.submit(e));
+document.addEventListener('change', e => journal.change(e));
 document.addEventListener('click', e => {
+  if (journal.click(e)) return;
   const b = e.target.closest('button');
   if (!b) return;
   if (b.hasAttribute('data-scroll')) document.querySelector('#explore-section')?.scrollIntoView({behavior:'smooth'});

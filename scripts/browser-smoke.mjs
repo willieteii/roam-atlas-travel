@@ -8,10 +8,17 @@ const expectedCount = destinations.length;
 const expectedAsia = destinations.filter(c => c.region === '亞洲').length;
 const profile = await mkdtemp(join(tmpdir(), 'roam-atlas-browser-'));
 const server = spawn(process.execPath, ['server.mjs'], {env:{...process.env,PORT:'5179'},windowsHide:true,stdio:'ignore'});
-const chrome = spawn(browser, ['--headless','--disable-gpu','--no-first-run','--no-default-browser-check','--remote-debugging-port=9239', '--user-data-dir='+profile,'http://localhost:5179'], {windowsHide:true,stdio:'ignore'});
+let chrome;
 const sleep = ms => new Promise(resolve => setTimeout(resolve,ms));
 let ws;
 try {
+  let ready = false;
+  for (let i=0;i<50;i++) {
+    try { if ((await fetch('http://localhost:5179')).ok) { ready=true; break; } } catch {}
+    await sleep(200);
+  }
+  if (!ready) throw new Error('Local server did not start');
+  chrome = spawn(browser, ['--headless','--disable-gpu','--no-first-run','--no-default-browser-check','--remote-debugging-port=9239', '--user-data-dir='+profile,'http://localhost:5179'], {windowsHide:true,stdio:'ignore'});
   let target;
   for(let i=0;i<50;i++){
     try { const list = await (await fetch('http://localhost:9239/json/list')).json(); target = list.find(x=>x.type==='page'); if(target) break; } catch {}
@@ -28,7 +35,10 @@ try {
   await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
   for(let i=0;i<50;i++){if(await evaluate("document.querySelectorAll('.country-card').length") === expectedCount)break;await sleep(200);}
   const count=await evaluate("document.querySelectorAll('.country-card').length");
-  if(count!==expectedCount)throw new Error('Expected '+expectedCount+' cards, got '+count);
+  if(count!==expectedCount) {
+    const diagnostic=await evaluate("(async()=>({url:location.href,body:document.body.innerText.slice(0,500),module:await import('/src/main.js').then(()=> 'ok').catch(e=>String(e))}))()");
+    throw new Error('Expected '+expectedCount+' cards, got '+count+' '+JSON.stringify(diagnostic));
+  }
   const screenshot=await send('Page.captureScreenshot',{format:'png'});
   await writeFile('scripts/preview.png',Buffer.from(screenshot.data,'base64'));
   await evaluate("document.querySelector('[data-region=亞洲]').click()");
@@ -42,7 +52,16 @@ try {
   await evaluate("document.querySelector('[data-save-plan]').click()");
   const saved=await evaluate("JSON.parse(localStorage.getItem('roam-plans')).austria");
   if(saved!==5)throw new Error('Plan was not saved');
+  await evaluate("location.hash='#/journal'");
+  await sleep(200);
+  await evaluate("document.querySelector('[data-journal=tab][data-id=wishlist]').click(); document.querySelector('[data-journal=add]').click()");
+  await evaluate("(()=>{const f=document.querySelector('#record-form'); f.elements.country.value='日本'; f.elements.city.value='京都'; f.elements.places.value='清水寺'; f.elements.start.value='2027-04-01'; f.requestSubmit()})()");
+  const wishlist=await evaluate("JSON.parse(localStorage.getItem('roam-travel-journal-v1'))");
+  if(wishlist?.[0]?.status!=='wishlist' || wishlist[0].city!=='京都')throw new Error('Wishlist record was not saved');
+  await evaluate("document.querySelector('[data-journal=visit]').click(); document.querySelector('#record-form').requestSubmit()");
+  const visited=await evaluate("JSON.parse(localStorage.getItem('roam-travel-journal-v1'))[0].status");
+  if(visited!=='visited')throw new Error('Wishlist conversion failed');
   console.log('Browser smoke test passed: '+count+' cards, region filter, 5-day itinerary, saved plan.');
 } finally {
-  ws?.close(); chrome.kill(); server.kill();
+  ws?.close(); chrome?.kill(); server.kill();
 }
