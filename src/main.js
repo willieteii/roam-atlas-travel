@@ -23,7 +23,6 @@ const icon = (name, size = 20) => `<svg width="${size}" height="${size}" viewBox
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const readStore = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
 const writeStore = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
-let favorites = readStore('roam-favorites', []);
 let plans = readStore('roam-plans', {});
 let countries = [], region = '全部目的地', query = '', selectedDays = 7, selectedDirection = 'forward';
 const byId = id => countries.find(c => c.id === id);
@@ -36,13 +35,13 @@ function cardArt(id) {
   return `<img class="landscape" src="${artCache.get(id)}" alt="" loading="lazy" decoding="async">`;
 }
 const route = () => location.hash.slice(2) || 'explore';
-const journal = createJournal({escape,icon,getCountries:() => countries,refresh:renderJournal});
+const journal = createJournal({escape,icon,art:cardArt,getCountries:() => countries,refresh:renderJournal});
 function renderJournal() {
-  app.innerHTML = header('journal') + journal.view();
+  app.innerHTML = header(journal.getTab() === 'wishlist' ? 'wishlist' : 'journal') + journal.view();
 }
 
 function header(active) {
-  const nav = [['explore','旅遊探索'],['planner','行程規劃'],['favorites','收藏清單'],['journal','旅遊足跡']];
+  const nav = [['explore','旅遊探索'],['planner','行程規劃'],['wishlist','想去清單'],['journal','旅遊足跡']];
   return `<header class="site-header"><div class="header-inner">
     <a class="brand" href="#/explore" aria-label="漫遊圖集首頁"><span class="brand-mark">${icon('compass', 30)}</span><span class="brand-name">漫遊圖集 <small>ROAM ATLAS</small></span></a>
     <nav aria-label="主選單">${nav.map(([key,label]) => `<a href="#/${key}" class="${active === key ? 'active' : ''}">${label}</a>`).join('')}</nav>
@@ -50,11 +49,11 @@ function header(active) {
   </div></header>`;
 }
 function card(c) {
-  const saved = favorites.includes(c.id);
+  const saved = journal.isWished(c.name);
   return `<article class="country-card">
     <div class="card-art"><a href="#/country/${c.id}" class="art-link" aria-label="探索${escape(c.name)}">${cardArt(c.id)}</a>
     <span class="region-badge">${escape(c.region)}</span>
-    <button class="save-icon ${saved ? 'saved' : ''}" data-favorite="${c.id}" aria-label="${saved ? '取消收藏' : '收藏'}${escape(c.name)}" aria-pressed="${saved}">${icon('bookmark',19)}</button></div>
+    <button class="save-icon ${saved ? 'saved' : ''}" data-favorite="${c.id}" aria-label="${escape(c.name)}：想去清單" aria-pressed="${saved}">${icon('bookmark',19)}</button></div>
     <a class="card-content" href="#/country/${c.id}"><div class="card-heading"><h3>${escape(c.name)}</h3><span class="country-code">${escape(c.id.toUpperCase())}</span></div>
     <p class="city-list">${icon('pin',16)} <span>${c.cities.map(x => escape(x.name)).join(' · ')}</span></p>
     <div class="card-footer"><span>${icon('calendar',16)} 建議 ${dayRange(c)}</span><span class="card-arrow">${icon('arrow',18)}</span></div></a>
@@ -115,9 +114,16 @@ function detail(c) {
       <div id="plan-preview"></div>
       <p class="plan-note">天數為旅遊規劃估算，請另確認航班、城際交通與景點開放時間。</p>
       <button class="primary-button" data-save-plan="${c.id}">${icon('bookmark',17)} 儲存此行程</button>
+      <button class="secondary-button" data-favorite="${c.id}"></button>
       <div id="save-status" role="status"></div>
     </aside></div></main>`;
+  updateWishButton(c);
   updatePlan(c);
+}
+function updateWishButton(c) {
+  const saved = journal.isWished(c.name), button = document.querySelector('.secondary-button');
+  button.innerHTML = saved ? `${icon('check',17)} 已在想去清單` : `${icon('plus',17)} 加入想去清單`;
+  button.setAttribute('aria-pressed',String(saved));
 }
 function updatePlan(c) {
   const plan = buildItinerary(c, selectedDays, selectedDirection);
@@ -138,19 +144,19 @@ function updatePlan(c) {
     <h3 class="preview-title">每日安排</h3><div class="timeline">${plan.days.map(d => `<div class="timeline-day"><span class="day-label">D${d.day}</span><div><strong>${escape(d.title)}</strong><p>${d.activities.map(escape).join('、')}</p></div></div>`).join('')}</div>
     ${plan.excluded.length ? `<div class="excluded"><h4>天數不足，暫不加入</h4>${plan.excluded.map(p => `<p><strong>${escape(p.name)}</strong> · ${escape(p.reason)}</p>`).join('')}</div>` : ''}`;
 }
-function collection(kind) {
-  const isPlan = kind === 'planner';
-  const list = countries.filter(c => isPlan ? Object.hasOwn(plans,c.id) : favorites.includes(c.id));
-  app.innerHTML = header(kind) + `<main class="page collection-page"><div class="section-kicker">${isPlan ? 'MY TRIPS' : 'SAVED DESTINATIONS'}</div>
-    <h1>${isPlan ? '我的行程' : '收藏清單'}</h1><p class="muted">${isPlan ? '查看與調整已儲存的旅行方案。' : '你收藏的目的地都在這裡。'}</p>
-    ${list.length ? `<div class="country-grid">${list.map(c => isPlan ? `<div class="saved-plan"><a href="#/country/${c.id}">${cardArt(c.id)}<h3>${escape(c.name)}</h3><p>${plans[c.id]?.days ?? plans[c.id]} 天行程 · 調整行程 →</p></a><button data-delete-plan="${c.id}">移除行程</button></div>` : card(c)).join('')}</div>`
-      : `<div class="empty-state">${icon(isPlan ? 'calendar' : 'bookmark',32)}<h2>${isPlan ? '還沒有儲存的行程' : '還沒有收藏的目的地'}</h2><p>先探索目的地，找到喜歡的旅行靈感。</p><a class="primary-button" href="#/explore">探索目的地 ${icon('arrow',17)}</a></div>`}</main>`;
+function planner() {
+  const list = countries.filter(c => Object.hasOwn(plans,c.id));
+  app.innerHTML = header('planner') + `<main class="page collection-page"><div class="section-kicker">MY TRIPS</div>
+    <h1>我的行程</h1><p class="muted">查看與調整已儲存的旅行方案。</p>
+    ${list.length ? `<div class="country-grid">${list.map(c => `<div class="saved-plan"><a href="#/country/${c.id}">${cardArt(c.id)}<h3>${escape(c.name)}</h3><p>${plans[c.id]?.days ?? plans[c.id]} 天行程 · 調整行程 →</p></a><button data-delete-plan="${c.id}">移除行程</button></div>`).join('')}</div>`
+      : `<div class="empty-state">${icon('calendar',32)}<h2>還沒有儲存的行程</h2><p>先探索目的地，找到喜歡的旅行靈感。</p><a class="primary-button" href="#/explore">探索目的地 ${icon('arrow',17)}</a></div>`}</main>`;
 }
 function render() {
   const current = route();
   if (current.startsWith('country/')) detail(byId(current.split('/')[1]));
-  else if (current === 'journal') renderJournal();
-  else if (current === 'planner' || current === 'favorites') collection(current);
+  else if (current === 'favorites') { location.replace('#/wishlist'); return; }
+  else if (current === 'journal' || current === 'wishlist') { journal.open(current === 'wishlist' ? 'wishlist' : 'visited'); renderJournal(); }
+  else if (current === 'planner') planner();
   else explore();
   window.scrollTo(0,0);
 }
@@ -177,10 +183,12 @@ document.addEventListener('click', e => {
     renderCards();
   }
   if (b.dataset.favorite) {
-    const id = b.dataset.favorite;
-    favorites = favorites.includes(id) ? favorites.filter(x => x !== id) : [...favorites,id];
-    writeStore('roam-favorites',favorites);
-    if (route() === 'favorites') collection('favorites'); else renderCards();
+    const country = byId(b.dataset.favorite);
+    if (!journal.toggleWish(country.name)) location.hash = '#/wishlist';
+    else if (route().startsWith('country/')) {
+      updateWishButton(country);
+      document.querySelector('#save-status').innerHTML = journal.isWished(country.name) ? '已加入，可到<a href="#/wishlist">想去清單</a>補上預算與時間' : '已從想去清單移除';
+    } else renderCards();
   }
   const current = route();
   const c = current.startsWith('country/') ? byId(current.split('/')[1]) : null;
@@ -194,13 +202,14 @@ document.addEventListener('click', e => {
     document.querySelector('#save-status').textContent = '已儲存至我的行程';
   }
   if (b.dataset.deletePlan) {
-    delete plans[b.dataset.deletePlan]; writeStore('roam-plans',plans); collection('planner');
+    delete plans[b.dataset.deletePlan]; writeStore('roam-plans',plans); planner();
   }
 });
 try {
   const response = await fetch(new URL('../data/destinations.json', import.meta.url));
   if (!response.ok) throw new Error('資料載入失敗');
   countries = await response.json();
+  journal.migrateFavorites('roam-favorites');
   window.addEventListener('hashchange',render);
   render();
 } catch {

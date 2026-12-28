@@ -64,12 +64,20 @@ try {
   await evaluate("document.querySelector('[data-save-plan]').click()");
   const saved=await evaluate("JSON.parse(localStorage.getItem('roam-plans')).austria");
   if(saved?.days!==5 || saved?.direction!=='reverse')throw new Error('Plan was not saved');
+  await evaluate("localStorage.setItem('roam-favorites','[\"korea\"]'); location.reload()");
+  for(let i=0;i<50;i++){await sleep(200);if(await evaluate("!!document.querySelector('.secondary-button')"))break;}
+  const migrated=await evaluate("JSON.parse(localStorage.getItem('roam-travel-journal-v1')).map(r=>r.country).join()+localStorage.getItem('roam-favorites')");
+  if(migrated!=='韓國null')throw new Error('Favorites were not merged: '+migrated);
+  await evaluate("document.querySelector('.secondary-button').click()");
+  if(await evaluate("JSON.parse(localStorage.getItem('roam-travel-journal-v1')).length")!==2)throw new Error('Wish button did not add');
+  await evaluate("document.querySelector('.secondary-button').click(); localStorage.removeItem('roam-travel-journal-v1'); location.reload()");
+  for(let i=0;i<50;i++){await sleep(200);if(await evaluate("!!document.querySelector('.secondary-button')"))break;}
   await evaluate("location.hash='#/journal'");
   await sleep(200);
   await evaluate("document.querySelector('[data-journal=tab][data-id=wishlist]').click(); document.querySelector('[data-journal=add]').click()");
-  await evaluate("(()=>{const f=document.querySelector('#record-form'); f.elements.country.value='日本'; f.elements.city.value='京都'; f.elements.places.value='清水寺'; f.elements.start.value='2027-04-01'; f.requestSubmit()})()");
+  await evaluate("(()=>{const f=document.querySelector('#record-form'); f.elements.country.value='日本'; f.elements.city.value='京都'; f.elements.places.value='清水寺'; f.elements.start.value='2027-04-01'; f.elements.travelStyle.value='group'; f.elements.budget.value='40000'; f.elements.priority.value='high'; f.elements.plannedMonth.value='2027-04'; f.requestSubmit()})()");
   const wishlist=await evaluate("JSON.parse(localStorage.getItem('roam-travel-journal-v1'))");
-  if(wishlist?.[0]?.status!=='wishlist' || wishlist[0].city!=='京都')throw new Error('Wishlist record was not saved');
+  if(wishlist?.[0]?.status!=='wishlist' || wishlist[0].city!=='京都' || wishlist[0].travelStyle!=='group' || wishlist[0].budget!=='40000' || wishlist[0].priority!=='high' || wishlist[0].plannedMonth!=='2027-04')throw new Error('Wishlist record was not saved');
   await evaluate("document.querySelector('[data-journal=visit]').click(); document.querySelector('#record-form').requestSubmit()");
   const visited=await evaluate("JSON.parse(localStorage.getItem('roam-travel-journal-v1'))[0].status");
   if(visited!=='visited')throw new Error('Wishlist conversion failed');
