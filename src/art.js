@@ -70,7 +70,7 @@ export function landscape(id = 'austria', wide = false) {
     const x=rand()*1000,y=225+rand()*85;
     ripples += `<path d="M${x} ${y}h${5+rand()*38}" stroke="#e9dfbf" opacity="${.08+rand()*.22}" stroke-width="1"/>`;
   }
-  return `<svg class="landscape" viewBox="0 0 1000 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="旅行風景插畫">
+  return `<svg xmlns="http://www.w3.org/2000/svg" class="landscape" viewBox="0 0 1000 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="旅行風景插畫">
   <defs><linearGradient id="sky-${id}${wide}" x2="0" y2="1"><stop stop-color="${sky}"/><stop offset="1" stop-color="${light}"/></linearGradient>
   <linearGradient id="lake-${id}${wide}" x2="0" y2="1"><stop stop-color="${mid}"/><stop offset="1" stop-color="${water}"/></linearGradient>
   <filter id="grain-${id}${wide}"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/></filter></defs>

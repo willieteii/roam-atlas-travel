@@ -40,8 +40,16 @@ try {
     const diagnostic=await evaluate("(async()=>({url:location.href,body:document.body.innerText.slice(0,500),module:await import('/src/main.js').then(()=> 'ok').catch(e=>String(e))}))()");
     throw new Error('Expected '+expectedCount+' cards, got '+count+' '+JSON.stringify(diagnostic));
   }
+  const brokenImages=await evaluate("Promise.all(Array.from(document.querySelectorAll('.card-art img')).map(async img=>{try { img.loading='eager'; await img.decode(); return img.naturalWidth ? 0 : 1; } catch { return 1; }})).then(a=>a.reduce((x,y)=>x+y,0))");
+  if(brokenImages) throw new Error('Broken destination images: '+brokenImages);
   const screenshot=await send('Page.captureScreenshot',{format:'png'});
   await writeFile('scripts/preview.png',Buffer.from(screenshot.data,'base64'));
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+  const overflow=await evaluate("document.documentElement.scrollWidth > window.innerWidth");
+  if(overflow) throw new Error('Mobile page overflows horizontally');
+  const mobileShot=await send('Page.captureScreenshot',{format:'png'});
+  await writeFile('scripts/preview-mobile.png',Buffer.from(mobileShot.data,'base64'));
+  await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
   await evaluate("document.querySelector('[data-region=亞洲]').click()");
   const asia=await evaluate("document.querySelectorAll('.country-card').length");
   if(asia!==expectedAsia)throw new Error('Expected '+expectedAsia+' Asian destinations, got '+asia);
