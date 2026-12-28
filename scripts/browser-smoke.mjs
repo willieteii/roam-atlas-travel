@@ -58,9 +58,12 @@ try {
   await evaluate("document.querySelector('[data-days=\"5\"]').click()");
   const days=await evaluate("document.querySelectorAll('.timeline-day').length");
   if(days!==5)throw new Error('Expected 5 days, got '+days);
+  await evaluate("(()=>{const s=document.querySelector('#route-direction');s.value='reverse';s.dispatchEvent(new Event('change',{bubbles:true}))})()");
+  const firstStop=await evaluate("document.querySelector('.route-stops strong').textContent");
+  if(firstStop!=='薩爾茲堡')throw new Error('Reverse route did not update');
   await evaluate("document.querySelector('[data-save-plan]').click()");
   const saved=await evaluate("JSON.parse(localStorage.getItem('roam-plans')).austria");
-  if(saved!==5)throw new Error('Plan was not saved');
+  if(saved?.days!==5 || saved?.direction!=='reverse')throw new Error('Plan was not saved');
   await evaluate("location.hash='#/journal'");
   await sleep(200);
   await evaluate("document.querySelector('[data-journal=tab][data-id=wishlist]').click(); document.querySelector('[data-journal=add]').click()");

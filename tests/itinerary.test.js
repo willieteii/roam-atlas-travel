@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { buildItinerary, getTripOptions } from '../src/itinerary.js';
 
 const country = { cities: [
-  { name: '維也納', days: 3, highlights: ['博物館', '宮殿', '咖啡館'], nearby: [{ name: '哈修塔特', days: 1 }] },
-  { name: '薩爾茲堡', days: 2, highlights: ['城堡', '老城'], nearby: [{ name: '國王湖', days: 1 }] }
+  { id:'vienna', name: '維也納', days: 3, highlights: ['博物館', '宮殿', '咖啡館'], nearby: [{ name: '哈修塔特', days: 1 }] },
+  { id:'salzburg', name: '薩爾茲堡', days: 2, highlights: ['城堡', '老城'], nearby: [{ name: '國王湖', days: 1 }] }
 ] };
 test('short trips prioritize the first city and explain omissions', () => {
   const trip = buildItinerary(country, 2);
