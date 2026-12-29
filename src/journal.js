@@ -6,10 +6,13 @@ const travelStyles = {independent:'自由行',package:'機加酒',group:'跟團'
 const priorities = {high:'高',medium:'中',low:'低'};
 const paths = {visited:'#/journal',wishlist:'#/wishlist'};
 
+// 移除資料庫無法儲存的字元：NUL 與不成對的代理字元（例如被截斷的表情符號）。
+const clean = text => text.replace(/\0|\p{Surrogate}/gu,'');
+
 export function normalizeRecord(input) {
   if (!input || !statuses.includes(input.status)) return null;
-  const record = { id: String(input.id || '').slice(0,100), status: input.status };
-  for (const field of fields) record[field] = String(input[field] ?? '').trim().slice(0, field === 'notes' ? 2000 : 300);
+  const record = { id: clean(String(input.id || '').slice(0,100)), status: input.status };
+  for (const field of fields) record[field] = clean(String(input[field] ?? '').trim().slice(0, field === 'notes' ? 2000 : 300));
   if (!record.id || (!record.country && !record.city && !record.places)) return null;
   for (const field of ['start','end']) if (record[field] && !/^\d{4}-\d{2}-\d{2}$/.test(record[field])) return null;
   if (record.start && record.end && record.end < record.start) return null;
@@ -45,7 +48,9 @@ export function sortRecords(records, status) {
   return list.sort((a,b) => rank(a) - rank(b) || when(a).localeCompare(when(b)));
 }
 
-export function createJournal({ escape, icon, art, getCountries, refresh }) {
+// onPersist：每次成功儲存後通知；{imported:true} 代表匯入或舊資料，沒有可信的修改時間。
+// cloudPanel：回傳要顯示在備份區塊上方的雲端同步 HTML。
+export function createJournal({ escape, icon, art, getCountries, refresh, onPersist, cloudPanel }) {
   let records = [];
   function load() {
     try {
@@ -58,9 +63,11 @@ export function createJournal({ escape, icon, art, getCountries, refresh }) {
   globalThis.addEventListener?.('storage', e => { if (e.key === KEY || e.key === null) load(); });
   let tab = 'visited', editor = null, message = '', notice = '', deleteId = null;
   const makeId = () => globalThis.crypto?.randomUUID?.() || Date.now() + '-' + Math.random().toString(36).slice(2);
-  const persist = () => {
-    try { localStorage.setItem(KEY, JSON.stringify(records)); return true; }
+  const persist = (options = {}) => {
+    try { localStorage.setItem(KEY, JSON.stringify(records)); }
     catch { message = '無法儲存至瀏覽器，請檢查儲存空間或隱私設定。'; return false; }
+    onPersist?.(options);
+    return true;
   };
   const monthLabel = r => r.status === 'wishlist' && r.plannedMonth ? '預計 ' + r.plannedMonth.replace('-',' 年 ').replace(/ 0?(\d+)$/,' $1 月') : '';
   const dateLabel = r => r.start ? r.start + (r.end && r.end !== r.start ? ' 至 ' + r.end : '') : monthLabel(r) || (r.status === 'visited' ? '日期未填' : '時間未定');
@@ -130,7 +137,8 @@ export function createJournal({ escape, icon, art, getCountries, refresh }) {
       ${message ? `<p class="journal-message" role="status">${escape(message)}</p>` : ''}
       ${form()}
       ${list.length ? `<div class="journal-grid">${list.map(recordCard).join('')}</div>` : `<div class="empty-state">${icon(tab === 'visited' ? 'map' : 'pin',32)}<h2>${tab === 'visited' ? '還沒有去過的紀錄' : '想去清單還是空的'}</h2><p>${wish ? '在旅遊探索按下書籤，或直接新增想去的地點。' : '新增地點與日期，開始建立你的旅遊足跡。'}</p><button class="primary-button" data-journal="add">${icon('plus',17)} 新增紀錄</button></div>`}
-      <div class="journal-backup"><p>紀錄只儲存在目前的瀏覽器。可匯出備份，或匯入先前的紀錄。</p>
+      ${cloudPanel?.() ?? ''}
+      <div class="journal-backup"><p>${cloudPanel ? '紀錄會先存在這個瀏覽器，登入雲端同步後也會存到雲端。' : '紀錄只儲存在目前的瀏覽器。'}可匯出備份，或匯入先前的紀錄。</p>
       <button class="text-button" data-journal="export">匯出備份</button><label class="text-button import-label">匯入備份<input id="journal-import" type="file" accept=".json,application/json"></label></div>
     </main>`;
   }
@@ -154,6 +162,7 @@ export function createJournal({ escape, icon, art, getCountries, refresh }) {
     if (action === 'ask-delete') { deleteId = id; refresh(); }
     if (action === 'keep') { deleteId = null; refresh(); }
     if (action === 'delete') {
+      load(); // 以最新的儲存內容為準，避免蓋掉其他分頁或雲端剛寫入的紀錄
       const old = records; records = records.filter(r => r.id !== id);
       if (!persist()) records = old;
       else message = '已刪除紀錄。';
@@ -177,6 +186,7 @@ export function createJournal({ escape, icon, art, getCountries, refresh }) {
       status.className = 'form-error'; status.setAttribute('role','alert'); status.textContent = message;
       e.target.append(status); return true;
     }
+    load();
     const old = records;
     records = records.some(r => r.id === record.id) ? records.map(r => r.id === record.id ? record : r) : [...records,record];
     if (!persist()) { records = old; const p = document.createElement('p'); p.className='form-error'; p.textContent=message; e.target.append(p); return true; }
@@ -193,10 +203,11 @@ export function createJournal({ escape, icon, art, getCountries, refresh }) {
       if (!Array.isArray(imported)) throw Error();
       const valid = imported.map(normalizeRecord);
       if (valid.some(r => !r)) throw Error();
+      load();
       const ids = new Set(records.map(r => r.id));
       const additions = valid.filter(r => { if (ids.has(r.id)) return false; ids.add(r.id); return true; });
       const old = records; records = [...records,...additions];
-      if (!persist()) records = old;
+      if (!persist({imported:true})) records = old;
       else message = `已匯入 ${additions.length} 筆新紀錄，重複紀錄已略過。`;
     } catch { message = '匯入失敗，請選擇有效的旅遊紀錄 JSON 備份。'; }
     refresh();
@@ -207,12 +218,24 @@ export function createJournal({ escape, icon, art, getCountries, refresh }) {
   const wishesFor = name => records.filter(r => r.status === 'wishlist' && r.country === name);
   // 回傳 false 表示未變更，需前往想去清單查看原因。
   function toggleWish(name) {
+    load();
     const wishes = wishesFor(name), old = records;
     if (wishes.some(r => !isBareWish(r))) {
       notice = `「${name}」已填寫想去計畫，為避免誤刪，請在這裡編輯或刪除。`;
       return false;
     }
     records = wishes.length ? records.filter(r => !wishes.includes(r)) : [...records,normalizeRecord({...blank('wishlist'),id:makeId(),country:name})];
+    if (persist()) return true;
+    records = old; notice = message;
+    return false;
+  }
+  // 加入一筆外部來源的紀錄（例如社群行程）；同一 id 已存在時不重複。
+  function addRecord(input) {
+    load();
+    const record = normalizeRecord(input);
+    if (!record) return false;
+    if (records.some(r => r.id === record.id)) return true;
+    const old = records; records = [...records,record];
     if (persist()) return true;
     records = old; notice = message;
     return false;
@@ -226,9 +249,10 @@ export function createJournal({ escape, icon, art, getCountries, refresh }) {
     const old = records;
     records = mergeFavorites(records,ids,getCountries());
     const added = records.length - old.length;
-    if (added && !persist()) { records = old; notice = message; return; }
+    if (added && !persist({imported:true})) { records = old; notice = message; return; }
     try { localStorage.removeItem(key); } catch {}
     if (added) notice = `已將 ${added} 個收藏併入想去清單。`;
   }
-  return {view,click,submit,change,open,toggleWish,migrateFavorites,isWished:name => wishesFor(name).length > 0,getTab:() => tab};
+  // reload：重新讀取 localStorage（雲端同步寫入後呼叫），不影響編輯中的表單。
+  return {view,click,submit,change,open,toggleWish,addRecord,hasRecord:id => records.some(r => r.id === id),migrateFavorites,reload:load,isEditing:() => editor !== null,isWished:name => wishesFor(name).length > 0,getTab:() => tab};
 }

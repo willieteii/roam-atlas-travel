@@ -1,0 +1,528 @@
+[
+ {
+  "id": "dcard-bali-6d",
+  "community": "Dcard",
+  "title": "峇里島烏布＋水明漾六日自由行",
+  "url": "https://www.dcard.tw/f/travel/p/262259532",
+  "published": "2026-10",
+  "countryId": "indonesia",
+  "country": "印尼",
+  "cities": [
+   "烏布",
+   "水明漾"
+  ],
+  "days": 6,
+  "travelStyle": "independent",
+  "summary": "前三晚住烏布跑景點，後兩晚移到水明漾放鬆購物；市區移動靠 Grab，遠一點的景點再包車。",
+  "route": [
+   "前 3 晚：住烏布，安排一日包車",
+   "後 2 晚：住水明漾，休閒與購物",
+   "另安排火山吉普車與火舞"
+  ],
+  "cost": {
+   "min": 37060,
+   "max": 37060,
+   "basis": "reported",
+   "includes": "機票、住宿、簽證、行程、當地開銷、小費",
+   "note": "兩人同行的每人總額；出發前約 26,974 元、當地約 10,086 元。發文月份由文章編號推估。",
+   "sources": []
+  },
+  "verified": "snippet",
+  "publishedApprox": true
+ },
+ {
+  "id": "dcard-phu-quoc-6d",
+  "community": "Dcard",
+  "title": "富國島六天五夜兩人美食行",
+  "url": "https://www.dcard.tw/f/travel/p/261510736",
+  "published": "2026-05",
+  "countryId": "vietnam",
+  "country": "越南",
+  "cities": [
+   "富國島"
+  ],
+  "days": 6,
+  "travelStyle": "independent",
+  "summary": "先玩北部再往南部，把動物園、海灘、日落小鎮和按摩排在一起，步調偏度假與吃喝。",
+  "route": [
+   "D1 北部：飯店、富國大世界、按摩",
+   "D2-3 Safari 動物園、海灘、日落小鎮與太陽世界"
+  ],
+  "cost": {
+   "min": 28250,
+   "max": 28500,
+   "basis": "reported",
+   "includes": "機票、住宿、門票、eSIM、保險、當地吃喝玩樂",
+   "note": "原文為兩人合計的分項（星宇機票 30,000、住宿 5,377 等），加總約 56,500 元後除以 2。發文月份由五月的旅行日期與文章編號推估。",
+   "sources": []
+  },
+  "verified": "snippet",
+  "publishedApprox": true
+ },
+ {
+  "id": "dcard-nz-south-14d",
+  "community": "Dcard",
+  "title": "紐西蘭南島 14 天四人自駕",
+  "url": "https://www.dcard.tw/f/travel/p/261312273",
+  "published": "2026-04",
+  "countryId": "new-zealand",
+  "country": "紐西蘭",
+  "cities": [
+   "瓦納卡"
+  ],
+  "days": 14,
+  "travelStyle": "independent",
+  "summary": "三月初旺季尾聲出發，四人分攤租車與住宿、早晚餐自煮，把預算留給直升機冰川健行和高空跳傘。",
+  "route": [],
+  "cost": {
+   "min": 93438,
+   "max": 93438,
+   "basis": "reported",
+   "includes": "機票、13 晚住宿、租車油錢、餐飲、活動門票",
+   "note": "四人同行的每人總額；其中機票 18,995 元為促銷價，活動約 33,660 元，不跳傘或不上冰川會明顯較低。",
+   "sources": []
+  },
+  "verified": "snippet"
+ },
+ {
+  "id": "dcard-seattle-vancouver-10d",
+  "community": "Dcard",
+  "title": "西雅圖、溫哥華、維多利亞美加 10 日",
+  "url": "https://www.dcard.tw/f/travel/p/260957588",
+  "published": "2026-02",
+  "countryId": "usa",
+  "country": "美國",
+  "cities": [
+   "西雅圖",
+   "溫哥華",
+   "維多利亞"
+  ],
+  "days": 10,
+  "travelStyle": "independent",
+  "summary": "一趟走兩國的城市與自然路線，西雅圖與溫哥華各住三晚，中間搭跨境巴士銜接。",
+  "route": [
+   "西雅圖 3 晚：華盛頓大學、Kerry Park、派克市場",
+   "搭跨境巴士前往加拿大",
+   "溫哥華 3 晚，並走訪維多利亞"
+  ],
+  "cost": {
+   "min": 63800,
+   "max": 75000,
+   "basis": "reported",
+   "includes": "機票、住宿、交通、簽證、景點、網卡保險、餐飲；上限另含伴手禮與購物",
+   "note": "原文分項加總為 75,000 元；下限扣除伴手禮 6,000 與購物 5,200。摘要未明寫是否每人，依機票 24,300 元判斷為單人、台幣。",
+   "sources": []
+  },
+  "verified": "snippet"
+ },
+ {
+  "id": "dcard-kyushu-drive-6d",
+  "community": "Dcard",
+  "title": "九州熊本到博多六日自駕",
+  "url": "https://www.dcard.tw/f/travel/p/262642027",
+  "published": "2026-12",
+  "countryId": "japan",
+  "country": "日本",
+  "cities": [
+   "熊本",
+   "高千穗",
+   "阿蘇",
+   "由布院",
+   "日田",
+   "博多"
+  ],
+  "days": 6,
+  "travelStyle": "independent",
+  "summary": "熊本進、博多出不走回頭路，只在中間三天租車，把市區與山區行程分開。",
+  "route": [
+   "D1 抵達熊本",
+   "D2 熊本城、通町筋",
+   "D3 高千穗峽划船、阿蘇、草千里",
+   "D4 九州動物園、由布院",
+   "D5 日田，前往博多",
+   "D6 博多返台"
+  ],
+  "cost": {
+   "min": 39000,
+   "max": 39200,
+   "basis": "reported",
+   "includes": "機票、住宿、交通、餐飲、門票",
+   "note": "原文每人約 39,000 元；分項為機票 13,000、住宿 15,000、交通 5,000、餐費 5,200、門票 1,000，加總 39,200。",
+   "sources": []
+  },
+  "verified": "snippet"
+ },
+ {
+  "id": "dcard-central-europe-group-13d",
+  "community": "Dcard",
+  "title": "奧捷斯匈 13 天跟團蜜月",
+  "url": "https://www.dcard.tw/f/travel/p/262112876",
+  "published": "2026-09",
+  "countryId": "austria",
+  "country": "奧地利",
+  "cities": [
+   "庫倫洛夫",
+   "格拉茲",
+   "蒂哈尼",
+   "布達佩斯"
+  ],
+  "days": 13,
+  "travelStyle": "group",
+  "summary": "跟巨匠旅遊的團一次走四國，扣掉飛行約有十天在當地；最推薦庫倫洛夫，但湖區往匈牙利那天拉車近六小時。",
+  "route": [
+   "D6 捷克庫倫洛夫",
+   "D9 奧地利格拉茲，車程最長的一天",
+   "D10 匈牙利蒂哈尼半島"
+  ],
+  "cost": {
+   "min": 130000,
+   "max": 130000,
+   "basis": "reported",
+   "includes": "團費；是否含小費與個人花費未載明",
+   "note": "原文說每人團費約 13 萬元，屬約數。路線天次由 8/18 出發日換算；發文月份由文章編號推估。",
+   "sources": []
+  },
+  "verified": "snippet",
+  "publishedApprox": true
+ },
+ {
+  "id": "dcard-egypt-13d",
+  "community": "Dcard",
+  "title": "埃及 13 天半自助小團",
+  "url": "https://www.dcard.tw/f/travel/p/261040199",
+  "published": "2026-03",
+  "countryId": "egypt",
+  "country": "埃及",
+  "cities": [
+   "開羅",
+   "亞斯文",
+   "路克索",
+   "紅海"
+  ],
+  "days": 13,
+  "travelStyle": "group",
+  "summary": "中文導遊帶的小團，把金字塔、沙漠露營、尼羅河河輪和紅海度假村排進同一趟。",
+  "route": [
+   "開羅：金字塔、大埃及博物館、哈利利市集",
+   "黑白沙漠露營",
+   "飛亞斯文，搭 3 晚尼羅河河輪",
+   "路克索：帝王谷、熱氣球",
+   "紅海度假村 2 晚，經開羅返台"
+  ],
+  "cost": {
+   "min": 138967,
+   "max": 138967,
+   "basis": "reported",
+   "includes": "團費等共同花費、機票、當地個人花費",
+   "note": "一人記帳總額：共同花費 82,275 元（2,570 美元 × 31.5，加 1,320 元），機票 34,315 元，其餘為個人支出；原文說可能略為少算。旅行日期為 2025/12/25 至 2026/1/6，發文月份由文章編號推估。原文標題含業者名稱，可能帶有推廣性質。",
+   "sources": []
+  },
+  "verified": "snippet",
+  "publishedApprox": true
+ },
+ {
+  "id": "ptt-seoul-5d",
+  "community": "PTT",
+  "title": "首爾五天四夜小資行",
+  "url": "https://www.ptt.cc/bbs/Korea_Travel/M.1771230302.A.21C.html",
+  "published": "2026-02",
+  "countryId": "korea",
+  "country": "韓國",
+  "cities": [
+   "首爾"
+  ],
+  "days": 5,
+  "travelStyle": "independent",
+  "summary": "用氣候同行卡搭大眾運輸，把韓屋村、宮殿與南山集中在市區走完，適合想壓低預算的人。",
+  "route": [
+   "D1 益善洞、仁寺洞、景福宮、北村、世運商街展望台",
+   "D2 敦義門博物館村、首爾路 7017、貞洞觀景台、亂打秀、南山、明洞"
+  ],
+  "cost": {
+   "min": 13700,
+   "max": 13700,
+   "basis": "reported",
+   "includes": "機票、住宿、交通、餐飲、雜費",
+   "note": "原文每人約 13,700 元（機票 5,000、住宿 5,500、交通 400、餐飲 2,000、雜費 800）。屬極省預算，另一論壇的同篇文章有留言認為交通費低估，一般應抓更高。",
+   "sources": [
+    "https://www.backpackers.com.tw/forum/showthread.php?t=10634175"
+   ]
+  },
+  "verified": "snippet"
+ },
+ {
+  "id": "ptt-hokkaido-5d",
+  "community": "PTT",
+  "title": "北海道五天四夜帶長輩之旅",
+  "url": "https://www.ptt.cc/bbs/Japan_Travel/M.1776306072.A.39D.html",
+  "published": "2026-04",
+  "countryId": "japan",
+  "country": "日本",
+  "cities": [
+   "小樽",
+   "富良野",
+   "美瑛",
+   "支笏湖"
+  ],
+  "days": 5,
+  "travelStyle": "independent",
+  "summary": "不自駕，以 JR、飯店接駁和一日遊串起小樽、富良野美瑛與支笏湖溫泉，帶長輩也不太累。",
+  "route": [
+   "D1 小樽：運河與市區散步",
+   "中段：參加富良野、美瑛一日遊",
+   "D4 小樽搭 JR 到千歲，接駁至支笏湖溫泉旅館",
+   "D5 支笏湖散步，前往機場返台"
+  ],
+  "cost": {
+   "min": 28750,
+   "max": 38750,
+   "basis": "reported",
+   "includes": "機票、住宿、一日遊、餐飲、交通、雜費",
+   "note": "原文總計寫每人 38,750 元，但可見分項（9,000＋12,400＋1,350＋6,000）只加到 28,750 元，故以兩者為範圍。機票部分用里程票；2026 年發文，旅行日期為 2025 年 6 月。",
+   "sources": []
+  },
+  "verified": "snippet"
+ },
+ {
+  "id": "ptt-europe-35d",
+  "community": "PTT",
+  "title": "法瑞義首次歐洲自助五週",
+  "url": "https://www.ptt.cc/bbs/EuropeTravel/M.1787731074.A.F2F.html",
+  "published": "2026-08",
+  "countryId": "france",
+  "country": "法國",
+  "cities": [
+   "巴黎",
+   "安錫",
+   "霞慕尼",
+   "策馬特",
+   "米蘭",
+   "威尼斯",
+   "佛羅倫斯",
+   "羅馬"
+  ],
+  "days": 35,
+  "travelStyle": "independent",
+  "summary": "暑假從法國、阿爾卑斯山區一路玩到義大利四大城，重點放在安全、交通和有冷氣的住宿，適合第一次長天數自助參考。",
+  "route": [
+   "法國：巴黎、安錫",
+   "阿爾卑斯山區：霞慕尼、策馬特",
+   "義大利：米蘭、威尼斯、佛羅倫斯、羅馬"
+  ],
+  "cost": {
+   "min": 170000,
+   "max": 170000,
+   "basis": "reported",
+   "includes": "全程旅費；細項未載明",
+   "note": "原文每人平均約 17 萬元，並認為更節省時有機會壓到 15 萬元內。天數以 7/19 出發、8/22 抵台計算。",
+   "sources": []
+  },
+  "verified": "snippet"
+ },
+ {
+  "id": "backpackers-penang-8d",
+  "community": "背包客棧",
+  "title": "檳城八天慢遊美食之旅",
+  "url": "https://www.backpackers.com.tw/forum/showthread.php?t=10636031",
+  "published": "2026-03",
+  "countryId": "malaysia",
+  "country": "馬來西亞",
+  "cities": [
+   "檳城",
+   "喬治城"
+  ],
+  "days": 8,
+  "travelStyle": "independent",
+  "summary": "連住喬治城市中心，早晚步行找小吃、中午回旅館避暑，是以吃為主的慢步調行程。",
+  "route": [
+   "D1 桃園經新加坡飛檳城，吃叻沙、炒粿條、煎蕊",
+   "其餘各天：喬治城步行覓食，路遠才叫車"
+  ],
+  "cost": {
+   "min": 19719,
+   "max": 19719,
+   "basis": "reported",
+   "includes": "機票、7 晚住宿、餐飲、交通雜支、eSIM、保險",
+   "note": "原文列出的預算總額：機票 6,314、住宿 8,900、餐費 2,800、交通雜支 1,000、eSIM 319、保險 386；餐費為預估值。",
+   "sources": []
+  },
+  "verified": "snippet"
+ },
+ {
+  "id": "backpackers-kansai-29d",
+  "community": "背包客棧",
+  "title": "帶爸媽關西慢遊 29 天",
+  "url": "https://www.backpackers.com.tw/forum/showthread.php?t=10642358",
+  "published": "2026-07",
+  "countryId": "japan",
+  "country": "日本",
+  "cities": [
+   "神戶",
+   "京都",
+   "近江八幡",
+   "大阪",
+   "伊勢",
+   "串本",
+   "和歌山",
+   "香川"
+  ],
+  "days": 29,
+  "travelStyle": "independent",
+  "summary": "市區搭大眾運輸，到近江八幡、和歌山與四國才分段租車，餐食約一半自己煮，長住也能控制花費。",
+  "route": [
+   "神戶、京都、近江八幡",
+   "大阪難波、松阪與伊勢神宮",
+   "串本、田邊與和歌山",
+   "四國香川，最後回大阪與臨空城"
+  ],
+  "cost": {
+   "min": 62161,
+   "max": 62161,
+   "basis": "reported",
+   "includes": "全程旅費；摘要未顯示完整分項",
+   "note": "原文每人約 62,161 元，家人同行分攤。發文月份依六月底結束的旅程與文章編號推估。",
+   "sources": []
+  },
+  "verified": "snippet",
+  "publishedApprox": true
+ },
+ {
+  "id": "backpackers-italy-group-10d",
+  "community": "背包客棧",
+  "title": "銀髮族義大利 10 天跟團",
+  "url": "https://www.backpackers.com.tw/forum/showthread.php?t=10637405",
+  "published": "2026-04",
+  "countryId": "italy",
+  "country": "義大利",
+  "cities": [
+   "米蘭",
+   "貝加莫",
+   "維洛納",
+   "威尼斯",
+   "佛羅倫斯",
+   "羅馬",
+   "比薩"
+  ],
+  "days": 10,
+  "travelStyle": "group",
+  "summary": "近七十歲夫妻的跟團經驗：長程段搭高鐵、住四星為主，餐食滿意，但每天走路多又晚回飯店，體力需中等以上。",
+  "route": [
+   "米蘭、貝加莫、維洛納",
+   "威尼斯 2 晚",
+   "高鐵到佛羅倫斯 1 晚",
+   "高鐵到羅馬 2 晚",
+   "蒙特普齊亞諾、比薩 1 晚",
+   "米蘭 1 晚後返台"
+  ],
+  "cost": {
+   "min": 109800,
+   "max": 109800,
+   "basis": "reported",
+   "includes": "團費；不含自費加購項目",
+   "note": "原文每人團費 109,800 元；米蘭大教堂登頂等為自費，小費是否內含未載明。發文月份依最早可見的四月下旬回覆判斷。",
+   "sources": []
+  },
+  "verified": "snippet",
+  "publishedApprox": true
+ },
+ {
+  "id": "backpackers-beijing-5d",
+  "community": "背包客棧",
+  "title": "北京五天四夜胡同小資行",
+  "url": "https://www.backpackers.com.tw/forum/showthread.php?t=10636066",
+  "published": "2026-03",
+  "countryId": "china",
+  "country": "中國",
+  "cities": [
+   "北京"
+  ],
+  "days": 5,
+  "travelStyle": "independent",
+  "summary": "住前門一帶胡同、靠地鐵移動，把長城、皇家園林和老城區排進五天；熱門景點需提早實名預約。",
+  "route": [
+   "D1 抵達前門，逛大柵欄",
+   "D3 慕田峪長城，晚上什剎海或南鑼鼓巷",
+   "D4 頤和園、圓明園、鳥巢與水立方夜景",
+   "D5 天壇或雍和宮，搭機返台"
+  ],
+  "cost": {
+   "min": 19500,
+   "max": 21500,
+   "basis": "estimated",
+   "includes": "機票、住宿、當地交通、餐飲、門票",
+   "note": "估算值：原文當地花費約 8,500 元內（不含機票），加上航空公司網頁 2026 年起台北－北京來回最低約 10,972 至 12,781 元；旺季會更高。",
+   "sources": [
+    "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E5%BE%9E-%E5%8F%B0%E5%8C%97-%E5%89%8D%E5%BE%80-%E5%8C%97%E4%BA%AC",
+    "https://flights.cathaypacific.com/destinations/zh_TW/%E5%BE%9E%E4%B8%AD%E5%9C%8B%E5%8F%B0%E7%81%A3%E5%88%B0%E5%8C%97%E4%BA%AC%E7%9A%84%E8%88%AA%E7%8F%AD"
+   ]
+  },
+  "verified": "snippet",
+  "publishedApprox": true
+ },
+ {
+  "id": "mobile01-hokkaido-campervan-8d",
+  "community": "Mobile01",
+  "title": "北海道露營車 8 天環道央",
+  "url": "https://www.mobile01.com/topicdetail.php?f=405&t=7306382",
+  "published": "2026-10",
+  "countryId": "japan",
+  "country": "日本",
+  "cities": [
+   "苫小牧",
+   "富良野",
+   "美瑛",
+   "旭川",
+   "札幌",
+   "小樽",
+   "洞爺湖"
+  ],
+  "days": 8,
+  "travelStyle": "independent",
+  "summary": "以露營車代替旅館，從苫小牧繞一圈回到原點，住宿與交通合併計算後比在台灣租露營車還划算。",
+  "route": [
+   "苫小牧取車，往富良野、美瑛",
+   "旭川、札幌",
+   "小樽、洞爺湖，回苫小牧還車"
+  ],
+  "cost": {
+   "min": 38000,
+   "max": 38000,
+   "basis": "reported",
+   "includes": "機票、露營車租金與保險、生活費",
+   "note": "原文兩人合計約 76,000 元（露營車 33,000、機票 20,000、生活費 23,000；日圓以 0.2 換算），每人約 38,000 元。8 天為租車天數，另需預留往返時間。",
+   "sources": []
+  },
+  "verified": "snippet"
+ },
+ {
+  "id": "mobile01-malaysia-6d",
+  "community": "Mobile01",
+  "title": "馬六甲＋吉隆坡雙城 6 日",
+  "url": "https://www.mobile01.com/topicdetail.php?f=406&t=7308731",
+  "published": "2026-10",
+  "countryId": "malaysia",
+  "country": "馬來西亞",
+  "cities": [
+   "馬六甲",
+   "吉隆坡"
+  ],
+  "days": 6,
+  "travelStyle": "independent",
+  "summary": "週六出發，落地直接包車到馬六甲趕上週末夜市，之後再包車回吉隆坡，兼顧古城與都會。",
+  "route": [
+   "抵達吉隆坡機場，包車到馬六甲住 2 晚",
+   "包車回程，途經布城與吉隆坡近郊",
+   "吉隆坡住 3 晚，搭機場快線離開"
+  ],
+  "cost": {
+   "min": 26000,
+   "max": 38000,
+   "basis": "estimated",
+   "includes": "機票、5 晚住宿、包車、當地交通、餐飲",
+   "note": "估算值：原文機票實付約 13,000 元、全程住宿約 15,000 元；住宿以兩人分攤（7,500）至單人負擔（15,000）計，包車與餐飲以 5,500 至 10,000 元假設。",
+   "sources": []
+  },
+  "verified": "snippet",
+  "publishedApprox": true
+ }
+]

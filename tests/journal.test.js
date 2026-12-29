@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizeRecord, mergeFavorites, sortRecords, isBareWish } from '../src/journal.js';
+import { createJournal, normalizeRecord, mergeFavorites, sortRecords, isBareWish } from '../src/journal.js';
 
 test('normalizes visited and wishlist records with optional dates', () => {
   const record = normalizeRecord({id:'one',status:'wishlist',city:' 京都 ',places:'清水寺'});
@@ -39,4 +39,27 @@ test('sorts wishes by priority then time and only treats empty wishes as bare', 
   assert.deepEqual(sortRecords(list,'wishlist').map(r => r.id),['soon','late','low','none']);
   assert.equal(isBareWish(list[0]),true);
   assert.equal(isBareWish(list[1]),false);
+});
+test('removes characters the database cannot store', () => {
+  const record = normalizeRecord({id:'one',status:'visited',city:'東\0京',notes:'好'.repeat(1999) + '😀'});
+  assert.equal(record.city,'東京');
+  assert.equal(record.notes,'好'.repeat(1999));
+  assert.equal(normalizeRecord({id:'two',status:'visited',city:'京都 😀'}).city,'京都 😀');
+});
+test('reports each successful save and mutates the latest stored records', () => {
+  const store = new Map([['roam-travel-journal-v1','[]']]), saves = [];
+  let fail = false;
+  globalThis.localStorage = {getItem:k => store.get(k) ?? null,setItem:(k,v) => { if (fail) throw Error('quota'); store.set(k,v); },removeItem:k => store.delete(k)};
+  try {
+    const journal = createJournal({escape:String,icon:() => '',art:() => '',getCountries:() => [{id:'japan',name:'日本',cities:[]}],refresh(){},onPersist:o => saves.push(o),cloudPanel:() => '<i id="cloud"></i>'});
+    assert.match(journal.view(),/<i id="cloud">/);
+    store.set('roam-travel-journal-v1',JSON.stringify([normalizeRecord({id:'cloud',status:'visited',city:'東京'})]));
+    assert.equal(journal.toggleWish('韓國'),true);
+    assert.deepEqual(JSON.parse(store.get('roam-travel-journal-v1')).map(r => r.country || r.id),['cloud','韓國']);
+    store.set('old-favorites','["japan"]'); journal.migrateFavorites('old-favorites');
+    assert.deepEqual(saves,[{},{imported:true}]);
+    fail = true; assert.equal(journal.toggleWish('法國'),false); assert.equal(saves.length,2);
+    store.set('roam-travel-journal-v1','[]'); journal.reload();
+    assert.equal(journal.isWished('韓國'),false); assert.equal(journal.isEditing(),false);
+  } finally { delete globalThis.localStorage; }
 });

@@ -1,0 +1,590 @@
+[
+  {
+    "id": "youtube-switzerland-15d",
+    "community": "YouTube",
+    "title": "瑞士15天省錢火車縱走：少女峰、策馬特、冰河列車",
+    "url": "https://www.youtube.com/watch?v=BgOVs_gKtMs",
+    "published": "2026-12",
+    "countryId": "switzerland",
+    "country": "瑞士",
+    "cities": [
+      "琉森",
+      "因特拉肯",
+      "策馬特",
+      "溫特圖爾"
+    ],
+    "days": 15,
+    "travelStyle": "independent",
+    "summary": "從琉森一路玩到策馬特，再搭冰河列車與伯連納線往東，用半價卡搭配少女峰通票壓低交通費。適合想把阿爾卑斯景觀一次走完、又願意自備食物的人。",
+    "route": [
+      "D1-2 台北經阿布達比到琉森",
+      "D3 琉森前往因特拉肯",
+      "D4 少女峰",
+      "D5 格林德瓦 First",
+      "D6 雪朗峰、米倫",
+      "D7 前往策馬特",
+      "D8 高納葛拉特、五湖步道",
+      "D9 策馬特健行",
+      "D10 冰河列車",
+      "D11 阿布拉線",
+      "D12 伯連納線到義大利蒂拉諾",
+      "D13 蘭德瓦薩高架橋，轉往溫特圖爾",
+      "D14-15 回程"
+    ],
+    "cost": {
+      "min": 92663,
+      "max": 102606,
+      "basis": "reported",
+      "includes": "機票、住宿、當地交通、餐飲、保險、網路；上限另含伴手禮",
+      "note": "影片說明欄列出的個人實際花費，本來就以台幣計（1 CHF≈39.4 TWD）；下限為扣除伴手禮。當地餐飲只花約 1,400 元，屬非常節省的吃法，一般人應再多抓餐費。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-new-zealand-campervan-15d",
+    "community": "YouTube",
+    "title": "紐西蘭南島冬季露營車15天",
+    "url": "https://www.youtube.com/watch?v=48ae5L9s8wE",
+    "published": "2026-12",
+    "countryId": "new-zealand",
+    "country": "紐西蘭",
+    "cities": [
+      "基督城",
+      "庫克山",
+      "瓦納卡",
+      "皇后鎮",
+      "蒂阿瑙"
+    ],
+    "days": 15,
+    "travelStyle": "independent",
+    "summary": "趁冬季淡季租露營車玩南島，營地可以當天再訂，並把預算留給直升機冰川健行與米佛峽灣遊船。三分之二自煮，是兼顧體驗與開銷的玩法。",
+    "route": [],
+    "cost": {
+      "min": 118263,
+      "max": 130498,
+      "basis": "reported",
+      "includes": "機票、露營車、油錢停車、營地與一晚飯店、餐飲、冰川健行與遊船；上限另含購物",
+      "note": "影片公布兩人合計 260,995 元，除以 2 約 130,498 元；下限為扣掉兩人購物 24,470 元後的每人金額。為冬季淡季價格。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-germany-swiss-tour-10d",
+    "community": "YouTube",
+    "title": "德瑞10天平價跟團：楚格峰與少女峰雙名峰",
+    "url": "https://www.youtube.com/watch?v=t5KMiftVeyI",
+    "published": "2026-11",
+    "countryId": "germany",
+    "country": "德國",
+    "cities": [
+      "羅騰堡",
+      "紐倫堡",
+      "慕尼黑",
+      "盧森",
+      "因特拉肯",
+      "伯恩",
+      "海德堡"
+    ],
+    "days": 10,
+    "travelStyle": "group",
+    "summary": "華航直飛法蘭克福的10天7晚團，一次走德國、奧地利邊境與瑞士，兩座名峰門票都含在團費內。優點是省事，但7天車程約27.5小時、飯店多半離市區較遠。",
+    "route": [
+      "觀光第1天 羅騰堡、紐倫堡",
+      "觀光第2天 瓦爾哈拉、雷根斯堡、慕尼黑",
+      "觀光第3天 楚格峰",
+      "觀光第4天 聖加侖、盧森",
+      "觀光第5天 少女峰、因特拉肯、伯恩",
+      "觀光第6天 伯恩、蒂蒂湖、斯圖加特",
+      "觀光第7天 Outlet、海德堡"
+    ],
+    "cost": {
+      "min": 120000,
+      "max": 124400,
+      "basis": "reported",
+      "includes": "機票、7晚飯店、少女峰與楚格峰門票、大部分餐食；上限另含小費",
+      "note": "影片公布一人團費 12 萬，小費 120 歐元約 4,400 元（片中匯率 1 EUR＝36.5 TWD）。未含 2 頓自理晚餐與購物。作者註明自費、非業配。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-turkey-tour-10d",
+    "community": "YouTube",
+    "title": "土耳其10天直飛跟團：卡帕多奇亞、棉堡、伊斯坦堡",
+    "url": "https://www.youtube.com/watch?v=Cgo4I-Ch4Vw",
+    "published": "2026-11",
+    "countryId": "turkey",
+    "country": "土耳其",
+    "cities": [
+      "安卡拉",
+      "卡帕多奇亞",
+      "棉堡",
+      "以弗所",
+      "阿拉恰特",
+      "伊斯坦堡"
+    ],
+    "days": 10,
+    "travelStyle": "group",
+    "summary": "桃園直飛的10天團，把鹽湖、奇岩、棉堡、以弗所與特洛伊遺跡，以及博斯普魯斯海峽遊船排成一圈。以低團費走完大景點，但會安排地毯、皮衣等購物站。",
+    "route": [],
+    "cost": {
+      "min": 43900,
+      "max": 43900,
+      "basis": "reported",
+      "includes": "影片標題所列團費（含直飛機票與五星飯店）",
+      "note": "金額取自影片標題的 43,900 元；說明欄沒有列出小費、簽證、熱氣球等自費項目是否包含，實際支出很可能更高。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-kenya-safari-7d",
+    "community": "YouTube",
+    "title": "肯亞7天6夜動物大遷徙：自訂機票加當地 Safari 團",
+    "url": "https://www.youtube.com/watch?v=mr_G_yRTGao",
+    "published": "2026-09",
+    "countryId": "kenya",
+    "country": "肯亞",
+    "cities": [
+      "奈洛比"
+    ],
+    "days": 7,
+    "travelStyle": "group",
+    "summary": "自己買經曼谷轉機的機票，再透過比價平台挑選奈洛比當地旅行社，參加7天6夜大遷徙團。比台灣出發的整套團便宜許多，適合能自行處理機票的人。",
+    "route": [],
+    "cost": {
+      "min": 77000,
+      "max": 100000,
+      "basis": "reported",
+      "includes": "機票、Safari 團費（含住宿、餐食、國家公園門票）",
+      "note": "影片說明欄列機票約 35,000 元、團費 1,275 美元；匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28），兩項相加約 77,100 元。上限採作者「不用10萬」的說法，留給簽證、小費與雜支。天數為團程，未計飛行日。",
+      "sources": [
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-austria-czech-hungary-12d",
+    "community": "YouTube",
+    "title": "奧捷匈12天自由行：布達佩斯、維也納、布拉格",
+    "url": "https://www.youtube.com/watch?v=p_3Tk-NI1b0",
+    "published": "2026-01",
+    "countryId": "austria",
+    "country": "奧地利",
+    "cities": [
+      "布達佩斯",
+      "維也納",
+      "哈修塔特",
+      "庫倫洛夫",
+      "布拉格"
+    ],
+    "days": 12,
+    "travelStyle": "independent",
+    "summary": "由布達佩斯往西北走到布拉格，中間穿插哈修塔特與 CK 小鎮，三國一次串完不走回頭路。機票之外的開銷控制得宜，是歐洲入門的親民選擇。",
+    "route": [
+      "D2-3 布達佩斯",
+      "D4-6 維也納",
+      "D7-9 哈修塔特、CK 小鎮",
+      "D9-10 布拉格"
+    ],
+    "cost": {
+      "min": 75350,
+      "max": 75350,
+      "basis": "reported",
+      "includes": "機票、9晚住宿、門票、交通、餐飲",
+      "note": "影片說明欄列出的每人台幣明細合計 75,350 元。旅行時間為 2025 年 5 月，影片於 2026 年 1 月發布，現在的物價可能較高。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-vietnam-north-south-14d",
+    "community": "YouTube",
+    "title": "越南14天由南到北：胡志明、會安、寧平、沙壩",
+    "url": "https://www.youtube.com/watch?v=eHQeW1qb3N4",
+    "published": "2026-09",
+    "countryId": "vietnam",
+    "country": "越南",
+    "cities": [
+      "胡志明市",
+      "會安",
+      "峴港",
+      "寧平",
+      "吉婆島",
+      "河內",
+      "沙壩"
+    ],
+    "days": 14,
+    "travelStyle": "independent",
+    "summary": "從胡志明市一路往北到沙壩梯田，古鎮、喀斯特地形、海島與山區都排進去，適合第一次去越南。作者也坦言步調很滿，可依體力刪減。",
+    "route": [],
+    "cost": {
+      "min": 22700,
+      "max": 44200,
+      "basis": "estimated",
+      "includes": "台越來回機票、住宿、當地交通、餐飲、行程",
+      "note": "影片公布境內每人約 380 歐元（不含國際機票與訂製服），匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28），約 13,400 元，另加台北—越南來回機票 9,295 元起為下限。上限改用越南旅遊網站的節省型預算 1,000 美元，加機票約 11,100 元。",
+      "sources": [
+        "https://www.vietnamtourism.com/en/two-weeks-in-vietnam-2026-the-only-first-timer-itinerary-you-need",
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E5%BE%9E-%E5%8F%B0%E5%8C%97-%E5%89%8D%E5%BE%80-%E8%B6%8A%E5%8D%97",
+        "https://flights.cathaypacific.com/destinations/zh_TW/%E5%BE%9E%E5%8F%B0%E5%8C%97%E5%88%B0%E8%B6%8A%E5%8D%97%E7%9A%84%E8%88%AA%E7%8F%AD",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-australia-twin-cities-10d",
+    "community": "YouTube",
+    "title": "澳洲10天雙城：墨爾本大洋路與雪梨藍山",
+    "url": "https://www.youtube.com/watch?v=nGRE1qqAD5E",
+    "published": "2026-04",
+    "countryId": "australia",
+    "country": "澳洲",
+    "cities": [
+      "墨爾本",
+      "雪梨"
+    ],
+    "days": 10,
+    "travelStyle": "independent",
+    "summary": "過年連假的家庭自由行，市區散步搭配大洋路、菲利浦島與藍山一日團，不必自駕也能看到自然景觀。適合帶家人第一次去澳洲。",
+    "route": [
+      "D1 新加坡轉機",
+      "D2 抵達墨爾本",
+      "D3 大洋路一日遊",
+      "D4 墨爾本市區",
+      "D5 墨爾本市區、菲利浦島看企鵝",
+      "D6 前往雪梨、港灣夕陽遊船",
+      "D7 藍山一日遊",
+      "D8 雪梨市區、雪梨塔",
+      "D9 歌劇院導覽、岩石區",
+      "D10 雪梨市區"
+    ],
+    "cost": {
+      "min": 56000,
+      "max": 99000,
+      "basis": "estimated",
+      "includes": "機票、住宿、當地交通、餐飲、一般門票",
+      "note": "影片未公布花費。以台北—澳洲來回機票 26,535～39,005 元，加 9 天當地花費估算：下限每日 150 澳幣，上限取墨爾本約 299、雪梨約 316 澳幣的平均水準；1 AUD≈21.5 TWD（2026-12-28）。未計春節漲幅與兩城之間的機票。",
+      "sources": [
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E5%BE%9E-%E5%8F%B0%E5%8C%97-%E5%89%8D%E5%BE%80-%E6%BE%B3%E6%B4%B2",
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E5%BE%9E-%E5%8F%B0%E5%8C%97-%E5%89%8D%E5%BE%80-%E5%A2%A8%E7%88%BE%E6%9C%AC",
+        "https://www.budgetyourtrip.com/australia/melbourne",
+        "https://www.budgetyourtrip.com/australia/sydney",
+        "https://viatravelers.com/?p=250073",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-usa-southwest-17d",
+    "community": "YouTube",
+    "title": "美西17天國家公園自駕大環線",
+    "url": "https://www.youtube.com/watch?v=KmoZKnXdsWM",
+    "published": "2026-06",
+    "countryId": "usa",
+    "country": "美國",
+    "cities": [
+      "洛杉磯",
+      "拉斯維加斯",
+      "錫安",
+      "布萊斯峽谷",
+      "拱門",
+      "紀念碑谷",
+      "佩吉",
+      "大峽谷"
+    ],
+    "days": 17,
+    "travelStyle": "independent",
+    "summary": "從洛杉磯租車繞行加州、內華達、猶他與亞利桑那四州，約 4,200 公里，把主要紅岩國家公園串成一圈。夏季沙漠高溫可達 42°C，作者特別提醒補水與防中暑。",
+    "route": [
+      "D1-3 洛杉磯、拉斯維加斯",
+      "D4-6 胡佛水壩、火焰谷、錫安",
+      "D7 布萊斯峽谷",
+      "D8 圓頂礁、峽谷地",
+      "D9 拱門、死馬點",
+      "D10 紀念碑谷",
+      "D11 馬蹄灣、羚羊谷",
+      "D12-13 大峽谷",
+      "D14 66號公路",
+      "D15 約書亞樹",
+      "D16 Outlet",
+      "D17 洛杉磯市區"
+    ],
+    "cost": {
+      "min": 106000,
+      "max": 220000,
+      "basis": "estimated",
+      "includes": "機票、住宿、當地交通、餐飲、一般門票",
+      "note": "此集未公布總花費。以台北—洛杉磯來回機票約 38,111 元，加 17 天當地花費估算：每人每日節省型約 121 美元、平均約 324 美元；匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28）。2026 年起部分國家公園對外國旅客另加收費用，需另計。",
+      "sources": [
+        "https://flights.ana.co.jp/zh-tw/flights-to-los-angeles",
+        "https://www.budgetyourtrip.com/united-states-of-america",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "youtube-peru-cusco-10d",
+    "community": "YouTube",
+    "title": "秘魯10天精華：庫斯科、聖谷、馬丘比丘",
+    "url": "https://www.youtube.com/watch?v=WYWFUKpP_j4",
+    "published": "2026-06",
+    "countryId": "peru",
+    "country": "秘魯",
+    "cities": [
+      "利馬",
+      "庫斯科",
+      "聖谷",
+      "熱水鎮",
+      "馬丘比丘"
+    ],
+    "days": 10,
+    "travelStyle": "independent",
+    "summary": "影片比較四種秘魯玩法，這是其中適合7至10天假期的直飛庫斯科版：先休息適應高海拔，再走聖谷，最後搭火車上馬丘比丘。火車票與門票建議提早約兩個月訂。",
+    "route": [],
+    "cost": {
+      "min": 84500,
+      "max": 119000,
+      "basis": "estimated",
+      "includes": "機票、住宿、餐飲、馬丘比丘火車與接駁巴士",
+      "note": "影片沒有給總額，只列單價（往返火車 150 美元起、接駁巴士 24 美元、旅館每晚約 100～150 美元、一般餐廳約 10 美元）。下限為 10 天、每日 77 美元加火車與巴士，上限為住宿每晚 150 美元、每日餐費 30 美元；再加台北—利馬來回機票約 53,263～58,794 元。匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28）。未含利馬—庫斯科機票與馬丘比丘門票。",
+      "sources": [
+        "https://www.tw.kayak.com/%E8%88%AA%E7%8F%AD/%E5%8F%B0%E7%81%A3-TW0/%E5%88%A9%E9%A6%AC-J-Chavez-Intl-LIM",
+        "https://www.budgetyourtrip.com/budgetreportadv.php?geonameid=&amp=&countrysearch=&amp=&country_code=PE&amp=&categoryid=0&amp=&budgettype=1&amp=&triptype=0&amp=&startdate=&amp=&enddate=&amp=&travelerno=0",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "ricksteves-greece-peloponnese-17d",
+    "community": "Rick Steves",
+    "title": "希臘伯羅奔尼撒半島17天自駕慢遊",
+    "url": "https://community.ricksteves.com/travel-forum/trip-reports/trip-report-a-wonderful-15-day-trip-to-peloponnese-greece",
+    "published": "2026-07",
+    "countryId": "greece",
+    "country": "希臘",
+    "cities": [
+      "皮洛斯",
+      "科羅尼",
+      "卡爾達米利",
+      "阿雷奧波利",
+      "吉西奧",
+      "莫奈姆瓦夏",
+      "斯特姆尼察"
+    ],
+    "days": 17,
+    "travelStyle": "independent",
+    "summary": "避開熱門離島，四個大人租一台車沿半島南端慢慢繞，古遺址、威尼斯城堡、海灘與山區步道都有。租車費由四人分攤很划算，適合家庭或好友同行。",
+    "route": [
+      "D1 雅典機場附近",
+      "D2-4 皮洛斯",
+      "D5 科羅尼",
+      "D6-8 卡爾達米利",
+      "D9-10 阿雷奧波利",
+      "D11-12 吉西奧",
+      "D13 莫奈姆瓦夏",
+      "D14-16 斯特姆尼察",
+      "D17 雅典機場附近"
+    ],
+    "cost": {
+      "min": 92500,
+      "max": 140000,
+      "basis": "estimated",
+      "includes": "機票、住宿、租車油錢、餐飲、門票",
+      "note": "原文只有部分單價（16 天租車 319 歐元、油錢約 235 歐元由 4 人分攤，雙人房每晚約 100～225 歐元，晚餐約 23 歐元），機票約 700 美元是美國出發。改以台北—雅典來回 40,828～44,283 元計；當地下限取希臘節省型每日 86 歐元，上限以原文單價推估約 1,800 歐元再加五成緩衝。匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28）。天數依各站住宿晚數排列。",
+      "sources": [
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E5%BE%9E-%E5%8F%B0%E5%8C%97-%E5%89%8D%E5%BE%80-%E9%9B%85%E5%85%B8",
+        "https://www.budgetyourtrip.com/greece/trip-cost-GR",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "ricksteves-spain-porto-16d",
+    "community": "Rick Steves",
+    "title": "西葡16天：巴塞隆納、安達魯西亞到波多",
+    "url": "https://community.ricksteves.com/travel-forum/trip-reports/trip-report-barcelona-and-andalucia-spain-then-porto-and-guimaraes-portugal",
+    "published": "2026-12",
+    "countryId": "spain",
+    "country": "西班牙",
+    "cities": [
+      "巴塞隆納",
+      "格拉納達",
+      "哥多華",
+      "塞維亞",
+      "波多",
+      "吉馬良斯"
+    ],
+    "days": 16,
+    "travelStyle": "independent",
+    "summary": "12月淡季走訪巴塞隆納與南部三座古城，再飛波多住五晚放慢腳步。冬天天氣晴朗，全程只帶手提行李，靠火車與短程航班就能銜接。",
+    "route": [
+      "D1 飛行",
+      "D2-4 巴塞隆納",
+      "D5-6 格拉納達",
+      "D7-8 哥多華",
+      "D9-10 塞維亞",
+      "D11-15 波多，期間去吉馬良斯一日遊",
+      "D16 回程"
+    ],
+    "cost": {
+      "min": 83000,
+      "max": 141500,
+      "basis": "estimated",
+      "includes": "機票、住宿、餐飲、當地交通、一般門票",
+      "note": "原文只提到零星單價，沒有總額。以台北—巴塞隆納來回 45,334～46,920 元，加西班牙 10 天、葡萄牙 5 天估算：節省型每日 73／67 歐元，平均每日 185／165 歐元。匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28）。原文從美國出發；歐洲境內兩段機票與波多離境的價差另計。",
+      "sources": [
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E5%BE%9E-%E5%8F%B0%E5%8C%97-%E5%89%8D%E5%BE%80-%E5%B7%B4%E5%A1%9E%E9%9A%86%E7%B4%8D",
+        "https://www.budgetyourtrip.com/spain/trip-cost-ES",
+        "https://www.budgetyourtrip.com/portugal/trip-cost-PT",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "ricksteves-scotland-inverness-14d",
+    "community": "Rick Steves",
+    "title": "蘇格蘭高地14天：定點因弗尼斯、免自駕",
+    "url": "https://community.ricksteves.com/travel-forum/trip-reports/scotland-inverness-and-the-highlands-two-weeks-november-no-rental-car",
+    "published": "2026-12",
+    "countryId": "uk",
+    "country": "英國",
+    "cities": [
+      "因弗尼斯",
+      "波特里",
+      "史特靈",
+      "亞伯丁",
+      "阿維莫爾"
+    ],
+    "days": 14,
+    "travelStyle": "independent",
+    "summary": "兩週都住在因弗尼斯車站旁，每天搭火車或巴士去天空島、尼斯湖、鄧諾特城堡等地一日往返。不用搬行李也不必右駕，11月遊客又少，適合喜歡慢慢走的獨旅者。",
+    "route": [],
+    "cost": {
+      "min": 109000,
+      "max": 158000,
+      "basis": "estimated",
+      "includes": "機票、住宿、餐飲、當地交通、一般門票",
+      "note": "原文沒有金額。以台北—倫敦來回 37,063 元起，加 14 天、因弗尼斯平均每人每日 204 英鎊為上限；下限假設長住公寓並自煮，當地花費抓平均的六成（本站假設）。1 GBP≈42.3 TWD（2026-12-28）。倫敦到因弗尼斯的交通另計。",
+      "sources": [
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E5%BE%9E-%E5%8F%B0%E5%8C%97-%E5%89%8D%E5%BE%80-%E5%80%AB%E6%95%A6",
+        "https://www.budgetyourtrip.com/united-kingdom/inverness/trip-cost-2646088",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "ricksteves-mexico-puebla-8d",
+    "community": "Rick Steves",
+    "title": "墨西哥8天：墨西哥城與普埃布拉文化之旅",
+    "url": "https://community.ricksteves.com/travel-forum/trip-reports/christmas-markets-in-central-mexico-an-early-december-trip-report",
+    "published": "2026-12",
+    "countryId": "mexico",
+    "country": "墨西哥",
+    "cities": [
+      "墨西哥城",
+      "普埃布拉"
+    ],
+    "days": 8,
+    "travelStyle": "independent",
+    "summary": "墨西哥城住三晚、普埃布拉住四晚，以博物館、老教堂、傳統小酒館與街頭小吃為主，兩地搭長途巴士即可銜接。12月初有節慶氣氛，適合喜歡歷史與美食的獨旅者。",
+    "route": [
+      "D1-3 墨西哥城",
+      "D4-7 普埃布拉",
+      "D8 離開"
+    ],
+    "cost": {
+      "min": 57700,
+      "max": 109000,
+      "basis": "estimated",
+      "includes": "機票、住宿、餐飲、當地交通、一般門票",
+      "note": "原文幾乎沒有金額，且部分住宿以點數兌換。以台北—墨西哥城來回 38,142～53,134 元，加 8 天、墨西哥城每日節省型約 74 美元到中等約 211 美元估算；匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28）。天數由 7 晚推算，未含飛行日。",
+      "sources": [
+        "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-mexico",
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E9%A3%9B%E5%BE%80-%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%9F%8E",
+        "https://www.budgetyourtrip.com/mexico/mexico-city/trip-cost-3530597",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "tripadvisor-patagonia-self-drive-12d",
+    "community": "Tripadvisor",
+    "title": "巴塔哥尼亞12晚自駕健行：查爾騰與百內",
+    "url": "https://www.tripadvisor.com/ShowTopic-g294276-i5357-k15608973-12_Day_Patagonia_Self_Drive_Itinerary_Dec_31_Jan_12-Patagonia.html",
+    "published": "2026-12",
+    "countryId": "argentina",
+    "country": "阿根廷",
+    "cities": [
+      "埃爾卡拉法特",
+      "埃爾查爾騰",
+      "百內國家公園"
+    ],
+    "days": 12,
+    "travelStyle": "independent",
+    "summary": "從埃爾卡拉法特租車，先到查爾騰走三條健行路線，中途看莫雷諾冰川，再跨到智利百內住五晚。這是網友出發前的規劃文，回覆者認為百內的住宿地點方便、離園區入口近。",
+    "route": [],
+    "cost": {
+      "min": 186000,
+      "max": 249000,
+      "basis": "estimated",
+      "includes": "機票、住宿、餐飲、當地移動與活動；不含租車",
+      "note": "只看到搜尋摘要，未見原文花費。以台北—布宜諾斯艾利斯來回約 53,650～67,284 元，加旅遊網站估計的中等預算 14 天 4,000～5,500 美元（含境內機票、不含國際機票與租車）；匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28）。租車與跨境費用需另加。",
+      "sources": [
+        "https://latamtravellers.com/blogs/news/how-much-does-patagonia-trip-cost-2026-usd-breakdown",
+        "https://www.tw.kayak.com/%E8%88%AA%E7%8F%AD/%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF-BUE/%E5%8F%B0%E5%8C%97-%E5%8F%B0%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E5%8F%8A%E5%85%B6%E4%BB%96%E6%A9%9F%E5%A0%B4-TPE",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "snippet"
+  },
+  {
+    "id": "tripadvisor-japan-golden-route-14d",
+    "community": "Tripadvisor",
+    "title": "日本14天快節奏：東京、高山、金澤、京都到廣島",
+    "url": "https://www.tripadvisor.com/ShowTopic-g294232-i525-k15495134-Fast_pace_travelers_14_full_days_in_Japan-Japan.html",
+    "published": "2026-02",
+    "countryId": "japan",
+    "country": "日本",
+    "cities": [
+      "東京",
+      "日光",
+      "箱根",
+      "高山",
+      "金澤",
+      "京都",
+      "奈良",
+      "廣島",
+      "大阪"
+    ],
+    "days": 14,
+    "travelStyle": "independent",
+    "summary": "把關東、北陸與關西到廣島排進同一趟，網友建議東京直接接箱根，再經名古屋到高山、白川鄉、金澤，最後進京都。回覆普遍提醒京都天數偏少，可刪掉鎌倉補給京都。",
+    "route": [],
+    "cost": {
+      "min": 84000,
+      "max": 149000,
+      "basis": "estimated",
+      "includes": "機票、住宿、餐飲、當地交通",
+      "note": "只看到搜尋摘要，未見原文花費。以台北—東京來回 14,926～16,848 元，加當地花費估算：下限每日約 150 美元（2025 年資料）乘 14 天，上限參考同論壇另一則三人 14 晚約 12,000 美元、每人約 4,000 美元的預算；匯率 1 USD＝33.05、1 EUR＝35.36 TWD（open.er-api.com，2026-12-28）。",
+      "sources": [
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E5%BE%9E-%E5%8F%B0%E5%8C%97-%E5%89%8D%E5%BE%80-%E6%9D%B1%E4%BA%AC",
+        "https://www.budgetyourtrip.com/blog/2025/05/what-the-data-says-how-much-should-you-really-budget-for-travel/",
+        "https://www.tripadvisor.com/ShowTopic-g294232-i525-k15286962-Budget_Planning-Japan.html",
+        "https://open.er-api.com/v6/latest/USD"
+      ]
+    },
+    "verified": "snippet"
+  }
+]

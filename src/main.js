@@ -3,6 +3,8 @@ import { buildItinerary, getTripOptions } from './itinerary.js';
 import { orderCities } from './route-order.js';
 import { combos } from './combos.js';
 import { createJournal } from './journal.js';
+import { createCloud } from './cloud.js';
+import { createCommunity } from './community.js';
 
 const app = document.querySelector('#app');
 const icons = {
@@ -35,13 +37,43 @@ function cardArt(id) {
   return `<img class="landscape" src="${artCache.get(id)}" alt="" loading="lazy" decoding="async">`;
 }
 const route = () => location.hash.slice(2) || 'explore';
-const journal = createJournal({escape,icon,art:cardArt,getCountries:() => countries,refresh:renderJournal});
+const journal = createJournal({escape,icon,art:cardArt,getCountries:() => countries,refresh:renderJournal,onPersist:options => cloud.notifyChanged(options),cloudPanel:() => cloud.view()});
+const cloud = createCloud({escape,icon,onData:showStoredData});
+let trips = null;
+const community = createCommunity({escape,icon,art:cardArt,getTrips:() => trips || [],isWished:t => journal.hasRecord('trip-' + t.id)});
+// 雲端同步寫入 localStorage 後，更新目前畫面。
+function showStoredData() {
+  plans = readStore('roam-plans',{});
+  journal.reload();
+  const current = route();
+  if (current === 'journal' || current === 'wishlist') { if (!journal.isEditing()) renderJournal(); }
+  else if (current === 'planner') planner();
+  else if (current === 'community') community.refresh();
+  else if (current.startsWith('country/')) { const c = byId(current.split('/')[1]); if (c) updateWishButton(c); }
+  else renderCards();
+}
+window.addEventListener('storage', e => { if (e.key === 'roam-plans' || e.key === null) plans = readStore('roam-plans',{}); });
+async function renderCommunity() {
+  if (!trips) {
+    app.innerHTML = header('community') + '<main class="page trips-page"><p class="muted" role="status">載入社群行程中…</p></main>';
+    try {
+      const response = await fetch(new URL('../data/community.json', import.meta.url));
+      if (!response.ok) throw new Error();
+      trips = await response.json();
+    } catch {
+      if (route() === 'community') app.innerHTML = header('community') + '<main class="page trips-page"><h1>無法載入社群行程</h1><p>請檢查網路後重新整理頁面。</p></main>';
+      return;
+    }
+    if (route() !== 'community') return;
+  }
+  app.innerHTML = header('community') + community.view();
+}
 function renderJournal() {
   app.innerHTML = header(journal.getTab() === 'wishlist' ? 'wishlist' : 'journal') + journal.view();
 }
 
 function header(active) {
-  const nav = [['explore','旅遊探索'],['planner','行程規劃'],['wishlist','想去清單'],['journal','旅遊足跡']];
+  const nav = [['explore','旅遊探索'],['community','社群行程'],['planner','行程規劃'],['wishlist','想去清單'],['journal','旅遊足跡']];
   return `<header class="site-header"><div class="header-inner">
     <a class="brand" href="#/explore" aria-label="漫遊圖集首頁"><span class="brand-mark">${icon('compass', 30)}</span><span class="brand-name">漫遊圖集 <small>ROAM ATLAS</small></span></a>
     <nav aria-label="主選單">${nav.map(([key,label]) => `<a href="#/${key}" class="${active === key ? 'active' : ''}">${label}</a>`).join('')}</nav>
@@ -157,14 +189,16 @@ function render() {
   else if (current === 'favorites') { location.replace('#/wishlist'); return; }
   else if (current === 'journal' || current === 'wishlist') { journal.open(current === 'wishlist' ? 'wishlist' : 'visited'); renderJournal(); }
   else if (current === 'planner') planner();
+  else if (current === 'community') renderCommunity();
   else explore();
   window.scrollTo(0,0);
 }
 document.addEventListener('input', e => {
   if (e.target.id === 'search') { query = e.target.value; renderCards(); }
 });
-document.addEventListener('submit', e => journal.submit(e));
+document.addEventListener('submit', e => { if (!cloud.submit(e)) journal.submit(e); });
 document.addEventListener('change', e => {
+  if (community.change(e)) return;
   journal.change(e);
   if (e.target.id === 'route-direction') {
     selectedDirection = e.target.value === 'reverse' ? 'reverse' : 'forward';
@@ -173,7 +207,7 @@ document.addEventListener('change', e => {
   }
 });
 document.addEventListener('click', e => {
-  if (journal.click(e)) return;
+  if (cloud.click(e) || journal.click(e)) return;
   const b = e.target.closest('button');
   if (!b) return;
   if (b.hasAttribute('data-scroll')) document.querySelector('#explore-section')?.scrollIntoView({behavior:'smooth'});
@@ -181,6 +215,11 @@ document.addEventListener('click', e => {
     region = b.dataset.region;
     document.querySelectorAll('[data-region]').forEach(x => { x.classList.toggle('selected',x.dataset.region === region); x.setAttribute('aria-pressed',String(x.dataset.region === region)); });
     renderCards();
+  }
+  if (b.dataset.tripWish) {
+    const t = trips?.find(x => x.id === b.dataset.tripWish);
+    if (t && journal.addRecord({id:'trip-' + t.id,status:'wishlist',country:t.country,city:t.cities.join('、'),travelStyle:t.travelStyle,budget:t.cost.max,notes:`${t.title}（${t.days} 天，${t.community}）\n${t.url}`})) { b.disabled = true; b.textContent = '已加入想去清單'; }
+    else location.hash = '#/wishlist';
   }
   if (b.dataset.favorite) {
     const country = byId(b.dataset.favorite);
@@ -198,11 +237,13 @@ document.addEventListener('click', e => {
     document.querySelector('#save-status').textContent = '';
   }
   if (b.dataset.savePlan) {
-    plans[b.dataset.savePlan] = {days:selectedDays,direction:selectedDirection}; writeStore('roam-plans',plans);
+    plans = readStore('roam-plans',{});
+    plans[b.dataset.savePlan] = {days:selectedDays,direction:selectedDirection}; writeStore('roam-plans',plans); cloud.notifyChanged();
     document.querySelector('#save-status').textContent = '已儲存至我的行程';
   }
   if (b.dataset.deletePlan) {
-    delete plans[b.dataset.deletePlan]; writeStore('roam-plans',plans); planner();
+    plans = readStore('roam-plans',{});
+    delete plans[b.dataset.deletePlan]; writeStore('roam-plans',plans); cloud.notifyChanged(); planner();
   }
 });
 try {
@@ -212,6 +253,7 @@ try {
   journal.migrateFavorites('roam-favorites');
   window.addEventListener('hashchange',render);
   render();
+  cloud.start();
 } catch {
   app.innerHTML = '<main class="page"><h1>無法載入目的地資料</h1><p>請重新整理頁面再試一次。</p></main>';
 }

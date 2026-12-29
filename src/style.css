@@ -181,3 +181,44 @@ button:disabled{opacity:.4;cursor:default}
 @media(max-width:760px){.header-inner,.page{width:calc(100% - 32px)}.site-header{height:auto}.header-inner{flex-wrap:wrap;gap:0;padding-top:11px}.brand-mark{width:36px;height:36px;border-radius:10px}.brand-name{font-size:19px}.header-end{font-size:11px}.header-inner nav{order:3;width:100%;height:43px;gap:24px}.header-inner nav a{font-size:14px}.hero{margin-top:14px;height:290px;border-radius:15px}.hero-copy{padding:24px;width:90%}.hero h1{font-size:36px}.hero-copy p{font-size:13px}.hero-shade{background:linear-gradient(90deg,#294638f2,#294638b3 58%,#29463820)}.hero-caption{font-size:10px;right:9px;bottom:9px}.explore-section{padding-top:24px}.section-heading{align-items:start;flex-direction:column;gap:12px}.search-box{width:100%}.country-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card-art{height:120px}.card-content{padding:11px}.card-heading h3{font-size:19px}.country-code{display:none}.city-list{font-size:12px}.card-footer{font-size:11px}.card-arrow{width:23px;height:23px}.detail-layout{grid-template-columns:1fr}.planner-panel{grid-row:1}.detail-banner-copy{padding:25px}.filter-row{margin:14px 0}.filters button{padding:6px 12px;font-size:13px}}
 @media(max-width:380px){.country-grid{grid-template-columns:1fr}.card-art{height:155px}.header-end span{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+.trips-page{padding-top:30px;padding-bottom:55px}
+.trips-page h1{font-size:34px}
+.trip-filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:22px 0 16px}
+.trip-filter{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:var(--muted)}
+.trip-filter select{width:100%;min-width:0;border:1px solid #d4d8cb;border-radius:9px;background:#fffefa;color:var(--ink);padding:9px 10px;font:inherit}
+.trip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:12px;align-items:start}
+.trip-card{border:1px solid var(--line);background:var(--paper);border-radius:16px;overflow:hidden}
+.trip-art{display:block;height:100px}
+.trip-art img{display:block;width:100%;height:100%;object-fit:cover}
+.trip-body{padding:18px 20px}
+.trip-body h3{font-size:20px;line-height:1.4;margin:11px 0 6px;overflow-wrap:anywhere}
+.trip-summary,.trip-card details{font-size:14px;line-height:1.65;color:var(--muted);margin-top:11px;overflow-wrap:anywhere}
+.trip-cost{display:flex;justify-content:space-between;align-items:start;gap:10px;background:#edf1e5;border-radius:10px;padding:11px 13px;margin-top:13px}
+.trip-cost strong{display:block;font-size:18px;color:var(--green)}
+.trip-cost span{font-size:12px;line-height:1.5;color:var(--muted)}
+.trip-cost em{font-style:normal;font-size:12px;font-weight:700;white-space:nowrap;border-radius:20px;padding:3px 9px;background:#f6e8dc;color:#8a4a2a}
+.trip-cost em.reported{background:var(--green);color:#fff9e9}
+.trip-card summary{cursor:pointer;font-weight:700;color:var(--green)}
+.trip-card details p{margin-top:8px}
+.trip-card details a{text-decoration:underline;color:var(--green);margin-right:4px}
+.trip-route{margin:8px 0 0;padding-left:0;list-style:none}
+.trip-route li{padding:4px 0;border-bottom:1px solid var(--line)}
+.trip-actions{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;border-top:1px solid var(--line);margin-top:14px;padding-top:9px;font-size:13px;font-weight:700;color:var(--green)}
+@media(max-width:1050px){.trip-filters{grid-template-columns:repeat(3,minmax(0,1fr))}.trip-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.trip-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.trip-grid{grid-template-columns:1fr}.trips-page h1{font-size:29px}}
+.cloud-panel{border:1px solid var(--line);background:var(--paper);border-radius:16px;padding:20px;margin-top:25px;font-size:14px;line-height:1.65}
+.cloud-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cloud-heading h2{font-size:20px}
+.cloud-status{border-radius:20px;padding:3px 10px;font-size:12px;font-weight:700;background:#eeece2;color:#5b6d60}
+.cloud-status[data-phase=synced]{background:var(--green);color:#fff9e9}
+.cloud-status[data-phase=syncing],.cloud-status[data-phase=pending]{background:#e8eee1;color:var(--green)}
+.cloud-status[data-phase=error],.cloud-status[data-phase=expired],.cloud-status[data-phase=misconfigured]{background:#f8e4de;color:#a34436}
+.cloud-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) auto;gap:14px;align-items:end;margin-top:14px}
+.cloud-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.cloud-form .cloud-actions{margin-top:0}
+.cloud-dialog{border:1px solid #e3cdbb;background:#fbf3ea;border-radius:10px;padding:13px 15px;margin-top:12px}
+.cloud-account{overflow-wrap:anywhere}
+.cloud-error{color:#a34436;margin-top:8px}
+.cloud-notice{color:var(--green);margin-top:8px}
+@media(max-width:760px){.cloud-form{grid-template-columns:1fr}.header-inner nav{gap:14px}}
+@media(max-width:380px){.header-inner nav{gap:7px}.header-inner nav a{font-size:12.5px}}

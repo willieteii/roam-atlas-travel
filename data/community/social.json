@@ -1,0 +1,536 @@
+[
+  {
+    "id": "blog-okinawa-drive-5d",
+    "community": "部落格",
+    "title": "沖繩本島自駕 5 天 4 夜",
+    "url": "https://shin.tw/jp-okinawa-travel/",
+    "published": "2026-09",
+    "countryId": "japan",
+    "country": "日本",
+    "cities": [
+      "沖繩北部",
+      "北谷",
+      "那霸"
+    ],
+    "days": 5,
+    "travelStyle": "independent",
+    "summary": "取車後先北上古宇利與水族館，再往中部、那霸收尾。飛行時間短、自駕彈性大，適合第一次去沖繩。",
+    "route": [
+      "D1 那霸機場取車、古宇利島周邊、美麗海水族館",
+      "D2 名護啤酒廠、海景咖啡、中部度假村",
+      "D3 青之洞窟一帶、美國村、國際通",
+      "D4 波上宮、Outlet、還車、國際通屋台",
+      "D5 國際通採買、返台"
+    ],
+    "cost": {
+      "min": 17000,
+      "max": 30000,
+      "basis": "estimated",
+      "includes": "機票、住宿、租車分攤、餐飲、門票體驗、網路",
+      "note": "文章給的預算區間，並非逐筆帳單。由分項加總（機票 5,000–12,000、住宿 4,000–10,000、租車 2,500–4,000、餐費 4,000–6,000、門票 1,500–3,000、網路 300–600），已扣除伴手禮，上限取文章總表的 30,000。文中有聯盟連結。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "blog-osaka-kyoto-family-5d",
+    "community": "部落格",
+    "title": "大阪京都過年家庭旅行 5 天 4 夜",
+    "url": "https://lillian.tw/osaka_lazybag/",
+    "published": "2026-02",
+    "countryId": "japan",
+    "country": "日本",
+    "cities": [
+      "大阪",
+      "京都"
+    ],
+    "days": 5,
+    "travelStyle": "independent",
+    "summary": "全程住大阪，用兩天往返京都，步調較緩，適合帶長輩同行。",
+    "route": [
+      "D1 抵達大阪、和牛燒肉",
+      "D2 黑門市場、心齋橋",
+      "D3 京都一日：和服體驗、清水寺、八坂神社",
+      "D4 嵐山一日",
+      "D5 返台"
+    ],
+    "cost": {
+      "min": 37774,
+      "max": 41974,
+      "basis": "reported",
+      "includes": "機票、住宿、交通、門票與和服、餐飲；上限另含購物 4,200",
+      "note": "文章列出的每人花費（4 人同行）：總計 41,974，扣除購物為 37,774。過年期間機票 20,762 偏高。未註明旅行年份，年份依 2026 年 2 月發布日期判斷。文中有聯盟連結與折扣碼。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "pixnet-bangkok-chiangrai-chiangmai-12d",
+    "community": "痞客邦",
+    "title": "曼谷、清萊、清邁慢遊 12 天",
+    "url": "https://swh6487sws6487.pixnet.net/blog/posts/929675647134222471",
+    "published": "2026-10",
+    "countryId": "thailand",
+    "country": "泰國",
+    "cities": [
+      "曼谷",
+      "清萊",
+      "清邁",
+      "南奔"
+    ],
+    "days": 12,
+    "travelStyle": "independent",
+    "summary": "飛曼谷再轉國內線到清萊，搭巴士到清邁，最後以臥鋪火車南返。避開暑假較貴的直飛清邁機票，把預算留給住宿。",
+    "route": [
+      "曼谷：河景飯店、農夫市集",
+      "曼谷飛清萊：夜市、按摩",
+      "清萊搭巴士到清邁：大學周邊",
+      "清邁往返南奔一日遊",
+      "臥鋪火車離開清邁，由曼谷返台"
+    ],
+    "cost": {
+      "min": 19990,
+      "max": 19990,
+      "basis": "reported",
+      "includes": "機票、住宿、交通、餐飲、景點、網路與保險",
+      "note": "兩人同行的每人實際花費：機票 4,663、住宿 7,289、交通 2,777、餐飲 2,757、景點 1,922、網路與保險 582。機票為廉航紅眼低價，旺季通常較貴。天數為文中所寫的 11+1 天；路線依內文順序整理，未標逐日。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "pixnet-tokyo-ski-disney-8d",
+    "community": "痞客邦",
+    "title": "東京市區、滑雪與迪士尼 8 天",
+    "url": "https://youngmusic.pixnet.net/blog/posts/848410831697285569",
+    "published": "2026-01",
+    "countryId": "japan",
+    "country": "日本",
+    "cities": [
+      "東京",
+      "越後湯澤"
+    ],
+    "days": 8,
+    "travelStyle": "independent",
+    "summary": "以人形町為據點走東京熱門區域，中間安排一天新潟滑雪與一天迪士尼，一次玩到城市與雪地。",
+    "route": [
+      "D1 成田抵達、淺草、銀座",
+      "D2 池袋",
+      "D3 原宿、表參道、新宿",
+      "D4 月島、澀谷、晴空塔",
+      "D5 岩原滑雪場一日",
+      "D6 東京迪士尼",
+      "D7 人形町、前往成田",
+      "D8 返台"
+    ],
+    "cost": {
+      "min": 40000,
+      "max": 40000,
+      "basis": "estimated",
+      "includes": "整趟日本行程總預算（含機票約 13,000、五晚住宿約 8,500）",
+      "note": "文章於 2026 年 2 月下旬出發前寫的預算上限（每人 4 萬以內），不是實際結算。標題寫七天六夜，日程表列到第 8 天返台。文中有平台優惠碼。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "vocus-japan-autumn-16d",
+    "community": "方格子",
+    "title": "東京到大阪追紅葉 16 天",
+    "url": "https://vocus.cc/article/6b1ab5b7fd89780001b1ef20",
+    "published": "2026-12",
+    "countryId": "japan",
+    "country": "日本",
+    "cities": [
+      "東京",
+      "河口湖",
+      "名古屋",
+      "京都",
+      "大阪"
+    ],
+    "days": 16,
+    "travelStyle": "independent",
+    "summary": "由東向西走東京、富士山、名古屋、京都、大阪。拉長天數並跨不同緯度，較容易遇到各地紅葉的好時機。",
+    "route": [
+      "D1-4 東京、鎌倉",
+      "D5-6 河口湖賞楓",
+      "D7-8 名古屋",
+      "D9-10 京都：清水寺、嵐山、東寺夜楓",
+      "D11-13 京都轉大阪、市區",
+      "D14 伊勢神宮往返",
+      "D15 勝尾寺",
+      "D16 大阪返高雄"
+    ],
+    "cost": {
+      "min": 97500,
+      "max": 97500,
+      "basis": "reported",
+      "includes": "機票、住宿、交通、租車 2 天、餐飲、保險、網路與個人購物",
+      "note": "兩人合計約 195,000，除以 2。金額含個人購物，以及一位親戚同行 4 天的花費（不含其機票），文中未拆出購物，因此實際旅費應略低。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "vocus-north-china-16d",
+    "community": "方格子",
+    "title": "北京、山西、山東到南京 16 天",
+    "url": "https://vocus.cc/article/6af8706afd89780001f31f0f",
+    "published": "2026-11",
+    "countryId": "china",
+    "country": "中國",
+    "cities": [
+      "北京",
+      "山西",
+      "山東",
+      "南京"
+    ],
+    "days": 16,
+    "travelStyle": "independent",
+    "summary": "從山西古建築、北京皇城、山東儒家文化一路走到南京，適合喜歡歷史、時間充裕的人。",
+    "route": [
+      "北京 1 晚",
+      "山西 3 晚",
+      "北京 5 晚",
+      "山東 2 晚",
+      "南京 5 晚，返台"
+    ],
+    "cost": {
+      "min": 49000,
+      "max": 49000,
+      "basis": "reported",
+      "includes": "機票、住宿、交通、餐飲、6 次當地行程、保險、網路與購物",
+      "note": "兩人合計約 98,000，除以 2。含多件衣物、眼鏡等購物與家人同行 5 天的花費（不含其機票），文中未拆出購物。路線的晚數依文中各地括號數字判讀。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "vocus-egypt-group-10d",
+    "community": "方格子",
+    "title": "埃及神殿與紅海跟團 10 天",
+    "url": "https://vocus.cc/article/69aabc9efd897800018bad87",
+    "published": "2026-03",
+    "countryId": "egypt",
+    "country": "埃及",
+    "cities": [
+      "開羅",
+      "亞斯文",
+      "康孟波",
+      "路克索",
+      "赫加達"
+    ],
+    "days": 10,
+    "travelStyle": "group",
+    "summary": "開羅看金字塔與大埃及博物館，搭夜車南下亞斯文，再沿尼羅河到路克索與紅海。古蹟間距離長，跟團可省下交通安排。",
+    "route": [
+      "D1 台北經上海飛開羅",
+      "D2 開羅教堂、大埃及博物館",
+      "D3 吉薩金字塔、夜車南下",
+      "D4 亞斯文、風帆船",
+      "D5 阿布辛貝、康孟波神殿",
+      "D6 艾德夫、路克索神殿",
+      "D7 卡奈克神殿、帝王谷（自費）",
+      "D8 赫加達、返回開羅",
+      "D9-10 返台"
+    ],
+    "cost": {
+      "min": 76331,
+      "max": 104601,
+      "basis": "reported",
+      "includes": "團費、領隊與當地小費、加購行程；上限另含購物 28,270",
+      "note": "文章列出的個人花費：團費 60,900、小費 5,281、加購 10,150，合計 76,331；加上購物為 104,601。旅行日期為 1/16–1/25，未寫年份，依 2026 年 3 月發布日期判斷。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "vocus-turkey-group-10d",
+    "community": "方格子",
+    "title": "土耳其平價跟團 10 天",
+    "url": "https://vocus.cc/article/6a83e02bfd897800010c2b5a",
+    "published": "2026-09",
+    "countryId": "turkey",
+    "country": "土耳其",
+    "cities": [
+      "卡帕多奇亞",
+      "棉堡",
+      "以弗所",
+      "布爾薩",
+      "伊斯坦堡"
+    ],
+    "days": 10,
+    "travelStyle": "group",
+    "summary": "五萬元以下的入門團，涵蓋熱氣球、棉堡與伊斯坦堡等經典景點。全程搭巴士、拉車時間長，換來較低的團費。",
+    "route": [],
+    "cost": {
+      "min": 58480,
+      "max": 58480,
+      "basis": "reported",
+      "includes": "團費、熱氣球、領隊導遊與其他小費、自理 3 餐",
+      "note": "每人團費 46,000、熱氣球 7,000、當地支出約 5,480（含 120 美元領隊導遊小費）。不含購物，文中聲明非業配。2026 年 8 月初出發。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "vocus-canada-aurora-rockies-12d",
+    "community": "方格子",
+    "title": "加拿大黃刀鎮極光與洛磯山 12 天",
+    "url": "https://vocus.cc/article/6ae8295dfd8978000100ba91",
+    "published": "2026-11",
+    "countryId": "canada",
+    "country": "加拿大",
+    "cities": [
+      "溫哥華",
+      "黃刀鎮",
+      "卡加利",
+      "班夫",
+      "傑士伯"
+    ],
+    "days": 12,
+    "travelStyle": "independent",
+    "summary": "九月中旬把極光、洛磯山自駕與溫哥華市區排進同一趟，用國內線串連，省下長途拉車。",
+    "route": [
+      "D1 抵達溫哥華",
+      "D2-4 飛黃刀鎮、追極光、卡麥隆瀑布",
+      "D5 飛卡加利、自駕到班夫",
+      "D6 夢蓮湖、露易絲湖",
+      "D7 冰原大道到傑士伯",
+      "D8 哥倫比亞冰原、坎莫爾",
+      "D9 返回卡加利、飛溫哥華",
+      "D10-11 溫哥華市區、史坦利公園",
+      "D12 返台"
+    ],
+    "cost": {
+      "min": 105800,
+      "max": 105800,
+      "basis": "reported",
+      "includes": "國際與國內機票、住宿、租車、門票與導覽、餐飲、保險與雜支",
+      "note": "文章列出的每人實際花費總計，含國際機票 20,306、加拿大國內線 22,388、住宿 25,592。住宿與租車為多人分攤。2026 年 9 月旅行。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "vocus-tasmania-melbourne-15d",
+    "community": "方格子",
+    "title": "塔斯馬尼亞與墨爾本自駕 15 天",
+    "url": "https://vocus.cc/article/69f8915efd89780001902275",
+    "published": "2026-05",
+    "countryId": "australia",
+    "country": "澳洲",
+    "cities": [
+      "荷巴特",
+      "酒杯灣",
+      "搖籃山",
+      "墨爾本"
+    ],
+    "days": 15,
+    "travelStyle": "independent",
+    "summary": "八人分兩台車走塔斯馬尼亞海岸、火焰灣與搖籃山，並搭配墨爾本近郊。多人分攤可壓低租車與住宿費。",
+    "route": [
+      "塔斯馬尼亞：布魯尼島、亞瑟港、酒杯灣、火焰灣、搖籃山",
+      "墨爾本：普芬比利火車、菲利普島企鵝、市區"
+    ],
+    "cost": {
+      "min": 106000,
+      "max": 106000,
+      "basis": "reported",
+      "includes": "桃園–墨爾本與墨爾本–荷巴特來回機票、住宿、租車、油錢、餐飲、門票",
+      "note": "文中寫扣除機票後每人不到 70,000，另列來回機票約 30,000 與 6,000，相加約 106,000，屬於上限。購物未說明；未標逐日行程。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "vocus-busan-6d",
+    "community": "方格子",
+    "title": "釜山小資自由行 6 天 5 夜",
+    "url": "https://vocus.cc/article/6a193fd6fd8978000190839c",
+    "published": "2026-06",
+    "countryId": "korea",
+    "country": "韓國",
+    "cities": [
+      "釜山"
+    ],
+    "days": 6,
+    "travelStyle": "independent",
+    "summary": "靠地鐵移動，把付費景點集中在兩張 24 小時釜山 Pass 的效期內，壓低門票與交通花費。",
+    "route": [],
+    "cost": {
+      "min": 14482,
+      "max": 14482,
+      "basis": "reported",
+      "includes": "機票、5 晚住宿、當地交通、餐飲、釜山 Pass、網卡",
+      "note": "兩人合計 28,964，每人 14,482，不含購物與伴手禮。屬於促銷機票加精省玩法的低標。文中有聯盟與回饋連結；未標逐日行程。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "vocus-new-zealand-south-10d",
+    "community": "方格子",
+    "title": "紐西蘭南島自駕環線 10 天",
+    "url": "https://vocus.cc/article/6ad166d6fd89780001068e8e",
+    "published": "2026-10",
+    "countryId": "new-zealand",
+    "country": "紐西蘭",
+    "cities": [
+      "基督城",
+      "蒂卡波湖",
+      "庫克山",
+      "但尼丁",
+      "蒂阿瑙",
+      "皇后鎮"
+    ],
+    "days": 10,
+    "travelStyle": "independent",
+    "summary": "基督城進、皇后鎮出，串起湖泊、庫克山與米佛峽灣，不走回頭路，適合第一次去南島。",
+    "route": [
+      "D1 基督城到阿卡羅阿",
+      "D2 蒂卡波湖",
+      "D3 庫克山、胡克谷步道",
+      "D4 奧瑪魯到但尼丁",
+      "D5 蒂阿瑙",
+      "D6 米佛峽灣一日",
+      "D7-8 皇后鎮",
+      "D9 瓦納卡往返",
+      "D10 皇后鎮離境"
+    ],
+    "cost": {
+      "min": 86000,
+      "max": 120000,
+      "basis": "estimated",
+      "includes": "機票、住宿、租車油錢、餐飲、活動、雜支",
+      "note": "估算：同一沙龍的 2026 年預算文為兩人分攤、每人 10 天 NZD 3,375–4,150，以 1 NZD 約 17.8 TWD 換算為 60,000–74,000；加上台北–基督城來回機票約 26,000–46,000（搜尋結果所見票價，非皇后鎮離境票）。異地還車費另計。",
+      "sources": [
+        "https://vocus.cc/article/6adeb99cfd89780001fd2dc3",
+        "https://flights.cathaypacific.com/destinations/zh_TW/%E5%BE%9E%E4%B8%AD%E5%9C%8B%E5%8F%B0%E7%81%A3%E5%88%B0%E5%9F%BA%E7%9D%A3%E5%9F%8E%E7%9A%84%E8%88%AA%E7%8F%AD",
+        "https://flights.evaair.com/zh-tw/%E8%88%AA%E7%8F%AD-%E9%A3%9B%E5%BE%80-%E5%9F%BA%E7%9D%A3%E5%9F%8E"
+      ]
+    },
+    "verified": "page"
+  },
+  {
+    "id": "threads-italy-20d",
+    "community": "Threads",
+    "title": "義大利南北縱走 20 天",
+    "url": "https://www.threads.com/@luckyfong/post/DTXKv3sDzGx/",
+    "published": "2026-01",
+    "countryId": "italy",
+    "country": "義大利",
+    "cities": [
+      "威尼斯",
+      "佛羅倫斯",
+      "比薩",
+      "五漁村",
+      "羅馬",
+      "拿坡里",
+      "米蘭"
+    ],
+    "days": 20,
+    "travelStyle": "independent",
+    "summary": "五人同行，從威尼斯一路南下到拿坡里，再回米蘭，中段在托斯卡尼租車。刻意留白、不趕景點，適合想放慢步調的人。",
+    "route": [
+      "威尼斯",
+      "佛羅倫斯",
+      "比薩、五漁村",
+      "托斯卡尼租車",
+      "羅馬",
+      "拿坡里、龐貝",
+      "米蘭"
+    ],
+    "cost": {
+      "min": 70390,
+      "max": 70390,
+      "basis": "reported",
+      "includes": "機票、住宿、交通、門票、餐飲、生活用品",
+      "note": "貼文列出的每人平均：機票 15,000，其餘 55,390，不含個人購物。機票價格明顯偏低。貼文未寫幣別，依內容判斷為台幣；實際旅行日期未寫。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "threads-koh-chang-8d",
+    "community": "Threads",
+    "title": "泰國象島海島放鬆 8 天",
+    "url": "https://www.threads.com/@justus_chen/post/DXRFk7yGEEs/",
+    "published": "2026-04",
+    "countryId": "thailand",
+    "country": "泰國",
+    "cities": [
+      "象島"
+    ],
+    "days": 8,
+    "travelStyle": "independent",
+    "summary": "飛到泰國後用車船聯票接駁上島，島上租車或叫車移動，以海島、按摩和當地體驗為主。",
+    "route": [],
+    "cost": {
+      "min": 28000,
+      "max": 35000,
+      "basis": "reported",
+      "includes": "機票、住宿、車船聯票、當地交通、餐飲、按摩與體驗；上限另含紀念品",
+      "note": "台幣支出 20,118，加上泰銖支出，以 1 THB 約 0.97 TWD 換算。不含紀念品約 28,000，含 6,785 銖紀念品約 35,000。貼文的泰銖總計（13,496）與分項加總（14,994）不符，這裡採分項。貼文未說明是否多人分攤，視為一人花費。旅行日期 4/11–4/18。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "funliday-busan-gyeongju-5d",
+    "community": "Funliday",
+    "title": "釜山加慶州經典路線 5 天 4 夜",
+    "url": "https://www.funliday.com/posts/busan-5d4n/",
+    "published": "2026-12",
+    "countryId": "korea",
+    "country": "韓國",
+    "cities": [
+      "釜山",
+      "慶州"
+    ],
+    "days": 5,
+    "travelStyle": "independent",
+    "summary": "每天集中走一個區域，並抽一天去慶州看古蹟，海景與歷史都有，適合第一次去釜山。",
+    "route": [
+      "D1 南浦洞、札嘎其市場、釜山塔",
+      "D2 海雲台、膠囊列車",
+      "D3 甘川洞文化村、廣安里",
+      "D4 慶州一日遊",
+      "D5 影島、太宗台、返台"
+    ],
+    "cost": {
+      "min": 17500,
+      "max": 32500,
+      "basis": "estimated",
+      "includes": "機票、住宿、交通、餐飲、景點",
+      "note": "平台文章的預算估計，兩人合計 35,000–65,000，除以 2，並非實際帳單。旺季機票可能更高。頁面有廣告與聯盟連結。",
+      "sources": []
+    },
+    "verified": "page"
+  },
+  {
+    "id": "funliday-hongkong-package-4d",
+    "community": "Funliday",
+    "title": "香港機加酒 4 天 3 夜",
+    "url": "https://www.funliday.com/posts/2026-hongkong/",
+    "published": "2026-01",
+    "countryId": "hong-kong",
+    "country": "香港",
+    "cities": [
+      "香港"
+    ],
+    "days": 4,
+    "travelStyle": "package",
+    "summary": "平台整理 2026 年香港展覽與活動，並推薦機加酒自由行方案，適合想省下訂房比價、行程自己排的人。",
+    "route": [],
+    "cost": {
+      "min": 10999,
+      "max": 17900,
+      "basis": "reported",
+      "includes": "機票、3 晚住宿（兩人一室，含稅）；不含餐飲、當地交通與門票",
+      "note": "文中兩個 4 天 3 夜方案的每人起價，17,900 元為農曆新年出發並含早餐。這是旅行社套裝售價，不是整趟花費，且可能已截止。內容帶推廣性質與追蹤連結。",
+      "sources": []
+    },
+    "verified": "page"
+  }
+]
